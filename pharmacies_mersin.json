@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "İREM ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
-      "phone": "03242357656",
-      "lat": 36.822698,
-      "lon": 34.637589,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "ERİKCİ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.62268,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "İREM ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
+      "phone": "03242357656",
+      "lat": 36.822698,
+      "lon": 34.637589,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MERKEZ  ECZANESİ",
@@ -92,6 +92,16 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
+      "name": "VERA ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "YENİ MH. 33180 SK. LARA KONUTLARI B BLOK ALTI NO:4G           \n          MEZİTLİ KİTAPSAN ARKASI",
+      "phone": "05454032022",
+      "lat": 36.755211,
+      "lon": 34.536686,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
       "name": "ECEM ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. G.M.K. BULV. YILMAZ APT. NO:810/A           \n          G.M.K. BULV. MEZİTLİ İŞ BANKASI KARŞISI",
@@ -112,32 +122,12 @@
       "shiftend": "30.11.2026 00:00"
     },
     {
-      "name": "VERA ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "YENİ MH. 33180 SK. LARA KONUTLARI B BLOK ALTI NO:4G           \n          MEZİTLİ KİTAPSAN ARKASI",
-      "phone": "05454032022",
-      "lat": 36.755211,
-      "lon": 34.536686,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "MERKEZ ECZANESİ",
       "district": "MUT",
       "address": "PINARBASI MAH KOCAHACI SOK.NO:27/D           \n          PINARBASI MAH KOCAHACI SOK.NO.29 MUT",
       "phone": "03247741253",
       "lat": 36.644772,
       "lon": 33.438232,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "DOLUNAY  ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MAH.CELAL BAYAR CAD.NO:24/C           \n          GÖKSU MH. CELAL BAYAR CD. NO:24/C",
-      "phone": "03247141424",
-      "lat": 36.380887,
-      "lon": 33.927866,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
@@ -172,22 +162,12 @@
       "shiftend": "30.11.2026 00:00"
     },
     {
-      "name": "EYLÜL ECZANESİ",
-      "district": "TARSUS",
-      "address": "TOZKOPARAN ZAHİT MH. 3812 SK. NO:28A           \n          CUMHURİYET KONUTLARI YANI, TOZKOPARAN ASM YANI",
-      "phone": "03246132233",
-      "lat": 36.928166,
-      "lon": 34.911909,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
-      "name": "NOKAY ECZANESİ",
-      "district": "TARSUS",
-      "address": "YENİ ÖMERLİ MAH. KARDEŞ LANGEN CAD. NO:2/B           \n          KARDEŞ  LANGEN BULV. ESKİ DEVLET HASTANESİ KARŞISI, İSTASYON CİVARI",
-      "phone": "03246222504",
-      "lat": 36.918243,
-      "lon": 34.885288,
+      "name": "DOLUNAY  ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MAH.CELAL BAYAR CAD.NO:24/C           \n          GÖKSU MH. CELAL BAYAR CD. NO:24/C",
+      "phone": "03247141424",
+      "lat": 36.380887,
+      "lon": 33.927866,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
@@ -210,6 +190,26 @@
       "lon": 34.859713,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "EYLÜL ECZANESİ",
+      "district": "TARSUS",
+      "address": "TOZKOPARAN ZAHİT MH. 3812 SK. NO:28A           \n          CUMHURİYET KONUTLARI YANI, TOZKOPARAN ASM YANI",
+      "phone": "03246132233",
+      "lat": 36.928166,
+      "lon": 34.911909,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "NOKAY ECZANESİ",
+      "district": "TARSUS",
+      "address": "YENİ ÖMERLİ MAH. KARDEŞ LANGEN CAD. NO:2/B           \n          KARDEŞ  LANGEN BULV. ESKİ DEVLET HASTANESİ KARŞISI, İSTASYON CİVARI",
+      "phone": "03246222504",
+      "lat": 36.918243,
+      "lon": 34.885288,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
     },
     {
       "name": "MESUT  ECZANESİ",
