@@ -62,16 +62,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ZEYNEL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
-      "phone": "03245154050",
-      "lat": 36.610144,
-      "lon": 34.303197,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "CADDE SAĞLIK ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MH. TÜRBE CD. NO:5A           \n          Hükümet konağı arkası",
@@ -80,6 +70,16 @@
       "lon": 34.309616,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "ZEYNEL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
+      "phone": "03245154050",
+      "lat": 36.610144,
+      "lon": 34.303197,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
     },
     {
       "name": "GÖNEN ECZANESİ",
@@ -172,16 +172,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ÖNDER GÜNER ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
-      "phone": "03246263301",
-      "lat": 36.926877,
-      "lon": 34.859713,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "EYLÜL ECZANESİ",
       "district": "TARSUS",
       "address": "TOZKOPARAN ZAHİT MH. 3812 SK. NO:28A           \n          CUMHURİYET KONUTLARI YANI, TOZKOPARAN ASM YANI",
@@ -210,6 +200,16 @@
       "lon": 34.915207,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "ÖNDER GÜNER ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
+      "phone": "03246263301",
+      "lat": 36.926877,
+      "lon": 34.859713,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MESUT  ECZANESİ",
