@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "ERİKCİ ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
-      "phone": "03242321718",
-      "lat": 36.807362,
-      "lon": 34.635154,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "TARIM ECZANESİ",
       "district": "AKDENİZ",
       "address": "NUSRATİYE MH. 5026 SK. ASİL APT. NO:34/E           \n          ESKİ DEVLET HASTANESİ ESKİ  ACİL SOKAĞI İHSANİYE ASM KARŞISICENGİZ TOPEL İLKOKULU CİVARI",
@@ -30,6 +20,16 @@
       "lon": 34.637589,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "ERİKCİ ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
+      "phone": "03242321718",
+      "lat": 36.807362,
+      "lon": 34.635154,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
     },
     {
       "name": "MERKEZ  ECZANESİ",
@@ -132,16 +132,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ATAKENT ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
-      "phone": "03247150020",
-      "lat": 36.415828,
-      "lon": 34.081918,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "29.11.2026 19:00"
-    },
-    {
       "name": "ERDAL ECZANESİ",
       "district": "SİLİFKE",
       "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
@@ -172,14 +162,14 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ÖNDER GÜNER ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
-      "phone": "03246263301",
-      "lat": 36.926877,
-      "lon": 34.859713,
+      "name": "ATAKENT ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
+      "phone": "03247150020",
+      "lat": 36.415828,
+      "lon": 34.081918,
       "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
+      "shiftend": "29.11.2026 19:00"
     },
     {
       "name": "EYLÜL ECZANESİ",
@@ -210,6 +200,16 @@
       "lon": 34.915207,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "ÖNDER GÜNER ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
+      "phone": "03246263301",
+      "lat": 36.926877,
+      "lon": 34.859713,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MESUT  ECZANESİ",
