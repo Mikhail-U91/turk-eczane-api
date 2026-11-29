@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "İREM ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
-      "phone": "03242357656",
-      "lat": 36.822698,
-      "lon": 34.637589,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "ERİKCİ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.62268,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "İREM ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
+      "phone": "03242357656",
+      "lat": 36.822698,
+      "lon": 34.637589,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MERKEZ  ECZANESİ",
@@ -62,16 +62,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ZEYNEL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
-      "phone": "03245154050",
-      "lat": 36.610144,
-      "lon": 34.303197,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "CADDE SAĞLIK ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MH. TÜRBE CD. NO:5A           \n          Hükümet konağı arkası",
@@ -80,6 +70,16 @@
       "lon": 34.309616,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "ZEYNEL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
+      "phone": "03245154050",
+      "lat": 36.610144,
+      "lon": 34.303197,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
     },
     {
       "name": "GÖNEN ECZANESİ",
@@ -132,6 +132,16 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
+      "name": "ATAKENT ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
+      "phone": "03247150020",
+      "lat": 36.415828,
+      "lon": 34.081918,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "29.11.2026 19:00"
+    },
+    {
       "name": "ERDAL ECZANESİ",
       "district": "SİLİFKE",
       "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
@@ -162,14 +172,14 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ATAKENT ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
-      "phone": "03247150020",
-      "lat": 36.415828,
-      "lon": 34.081918,
+      "name": "ÖNDER GÜNER ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
+      "phone": "03246263301",
+      "lat": 36.926877,
+      "lon": 34.859713,
       "workdate": "29.11.2026 08:00",
-      "shiftend": "29.11.2026 19:00"
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "EYLÜL ECZANESİ",
@@ -200,16 +210,6 @@
       "lon": 34.915207,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "ÖNDER GÜNER ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
-      "phone": "03246263301",
-      "lat": 36.926877,
-      "lon": 34.859713,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MESUT  ECZANESİ",
