@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "İREM ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
-      "phone": "03242357656",
-      "lat": 36.822698,
-      "lon": 34.637589,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "ERİKCİ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.62268,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "İREM ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
+      "phone": "03242357656",
+      "lat": 36.822698,
+      "lon": 34.637589,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MERKEZ  ECZANESİ",
@@ -132,16 +132,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ERDAL ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
-      "phone": "03247412997",
-      "lat": 36.319542,
-      "lon": 33.875585,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "DOLUNAY  ECZANESİ",
       "district": "SİLİFKE",
       "address": "GÖKSU MAH.CELAL BAYAR CAD.NO:24/C           \n          GÖKSU MH. CELAL BAYAR CD. NO:24/C",
@@ -170,6 +160,16 @@
       "lon": 34.081918,
       "workdate": "29.11.2026 08:00",
       "shiftend": "29.11.2026 19:00"
+    },
+    {
+      "name": "ERDAL ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
+      "phone": "03247412997",
+      "lat": 36.319542,
+      "lon": 33.875585,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "EYLÜL ECZANESİ",
@@ -232,6 +232,16 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
+      "name": "DİLAN ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "50. YIL MH. 2701 SK. NO:10A           \n          50. YIL MH. 2,5 ÇEVRE YOLU MİMAR SİNAN ASM ÇAPRAZI, YASEMİN LYCHEE SOKAĞI",
+      "phone": "05442113346",
+      "lat": 36.792501,
+      "lon": 34.57897,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
       "name": "SİNEM ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "CUMHURİYET MH. 1. CD. NO:35/B           \n          ESKİ GÜLERYÜZ PASTANESİ(ÖZCANLAR KURUYEMİŞ) ÇAPRAZI BİSCOTTİ PATİSERİ YANI",
@@ -248,16 +258,6 @@
       "phone": "03243372522",
       "lat": 36.785434,
       "lon": 34.54015,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "DİLAN ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "50. YIL MH. 2701 SK. NO:10A           \n          50. YIL MH. 2,5 ÇEVRE YOLU MİMAR SİNAN ASM ÇAPRAZI, YASEMİN LYCHEE SOKAĞI",
-      "phone": "05442113346",
-      "lat": 36.792501,
-      "lon": 34.57897,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     }
