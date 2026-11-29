@@ -62,16 +62,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ZEYNEL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
-      "phone": "03245154050",
-      "lat": 36.610144,
-      "lon": 34.303197,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "CADDE SAĞLIK ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MH. TÜRBE CD. NO:5A           \n          Hükümet konağı arkası",
@@ -82,22 +72,22 @@
       "shiftend": "30.11.2026 00:00"
     },
     {
+      "name": "ZEYNEL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
+      "phone": "03245154050",
+      "lat": 36.610144,
+      "lon": 34.303197,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
       "name": "GÖNEN ECZANESİ",
       "district": "GÜLNAR",
       "address": "SARAY MH. DEMİROLUK CD. AKKAVAK SK. NO:18/B           \n          ATATÜRK CD.NO:81",
       "phone": "03247513300",
       "lat": 36.338409,
       "lon": 33.402806,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "VERA ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "YENİ MH. 33180 SK. LARA KONUTLARI B BLOK ALTI NO:4G           \n          MEZİTLİ KİTAPSAN ARKASI",
-      "phone": "05454032022",
-      "lat": 36.755211,
-      "lon": 34.536686,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
@@ -120,6 +110,16 @@
       "lon": 34.467625,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
+    },
+    {
+      "name": "VERA ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "YENİ MH. 33180 SK. LARA KONUTLARI B BLOK ALTI NO:4G           \n          MEZİTLİ KİTAPSAN ARKASI",
+      "phone": "05454032022",
+      "lat": 36.755211,
+      "lon": 34.536686,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
     },
     {
       "name": "MERKEZ ECZANESİ",
@@ -172,16 +172,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "DÜRİYE ECZANESİ",
-      "district": "TARSUS",
-      "address": "82 EVLER MAH. 3145 SOK. NO:2           \n          YENİ DEVLET HASTANESİ ACİL KAPISI KARŞISI",
-      "phone": "03246145060",
-      "lat": 36.915874,
-      "lon": 34.915207,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "ÖNDER GÜNER ECZANESİ",
       "district": "TARSUS",
       "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
@@ -208,6 +198,16 @@
       "phone": "03246222504",
       "lat": 36.918243,
       "lon": 34.885288,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "DÜRİYE ECZANESİ",
+      "district": "TARSUS",
+      "address": "82 EVLER MAH. 3145 SOK. NO:2           \n          YENİ DEVLET HASTANESİ ACİL KAPISI KARŞISI",
+      "phone": "03246145060",
+      "lat": 36.915874,
+      "lon": 34.915207,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
