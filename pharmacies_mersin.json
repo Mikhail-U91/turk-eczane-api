@@ -92,16 +92,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ECEM ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "MERKEZ MH. G.M.K. BULV. YILMAZ APT. NO:810/A           \n          G.M.K. BULV. MEZİTLİ İŞ BANKASI KARŞISI",
-      "phone": "05547047533",
-      "lat": 36.746222,
-      "lon": 34.525591,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "DEĞER ECZANESİ",
       "district": "MEZİTLİ",
       "address": "SEYMENLİ MH. 45102 SK. NO:4/A           \n          ÇALTANA SİTESİ YANI , TECE SAĞLIK OCAĞI KARŞISI",
@@ -120,6 +110,16 @@
       "lon": 34.536686,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "ECEM ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "MERKEZ MH. G.M.K. BULV. YILMAZ APT. NO:810/A           \n          G.M.K. BULV. MEZİTLİ İŞ BANKASI KARŞISI",
+      "phone": "05547047533",
+      "lat": 36.746222,
+      "lon": 34.525591,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MERKEZ ECZANESİ",
@@ -172,16 +172,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "NOKAY ECZANESİ",
-      "district": "TARSUS",
-      "address": "YENİ ÖMERLİ MAH. KARDEŞ LANGEN CAD. NO:2/B           \n          KARDEŞ  LANGEN BULV. ESKİ DEVLET HASTANESİ KARŞISI, İSTASYON CİVARI",
-      "phone": "03246222504",
-      "lat": 36.918243,
-      "lon": 34.885288,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "DÜRİYE ECZANESİ",
       "district": "TARSUS",
       "address": "82 EVLER MAH. 3145 SOK. NO:2           \n          YENİ DEVLET HASTANESİ ACİL KAPISI KARŞISI",
@@ -212,6 +202,16 @@
       "shiftend": "30.11.2026 00:00"
     },
     {
+      "name": "NOKAY ECZANESİ",
+      "district": "TARSUS",
+      "address": "YENİ ÖMERLİ MAH. KARDEŞ LANGEN CAD. NO:2/B           \n          KARDEŞ  LANGEN BULV. ESKİ DEVLET HASTANESİ KARŞISI, İSTASYON CİVARI",
+      "phone": "03246222504",
+      "lat": 36.918243,
+      "lon": 34.885288,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
       "name": "MESUT  ECZANESİ",
       "district": "TOROSLAR",
       "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
@@ -232,16 +232,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "DİLAN ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "50. YIL MH. 2701 SK. NO:10A           \n          50. YIL MH. 2,5 ÇEVRE YOLU MİMAR SİNAN ASM ÇAPRAZI, YASEMİN LYCHEE SOKAĞI",
-      "phone": "05442113346",
-      "lat": 36.792501,
-      "lon": 34.57897,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "SİNEM ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "CUMHURİYET MH. 1. CD. NO:35/B           \n          ESKİ GÜLERYÜZ PASTANESİ(ÖZCANLAR KURUYEMİŞ) ÇAPRAZI BİSCOTTİ PATİSERİ YANI",
@@ -258,6 +248,16 @@
       "phone": "03243372522",
       "lat": 36.785434,
       "lon": 34.54015,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "DİLAN ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "50. YIL MH. 2701 SK. NO:10A           \n          50. YIL MH. 2,5 ÇEVRE YOLU MİMAR SİNAN ASM ÇAPRAZI, YASEMİN LYCHEE SOKAĞI",
+      "phone": "05442113346",
+      "lat": 36.792501,
+      "lon": 34.57897,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     }
