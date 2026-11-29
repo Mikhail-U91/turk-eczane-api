@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "İREM ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
-      "phone": "03242357656",
-      "lat": 36.822698,
-      "lon": 34.637589,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "ERİKCİ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SOK. NO:14/B           \n          YENİ MH. 5314 SK. NO:14 TOROS DEVLET HASTANESİ KARŞISI (ESKİ SSK HASTANESİ)/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.62268,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "İREM ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
+      "phone": "03242357656",
+      "lat": 36.822698,
+      "lon": 34.637589,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MERKEZ  ECZANESİ",
@@ -132,6 +132,26 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
+      "name": "ATAKENT ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
+      "phone": "03247150020",
+      "lat": 36.415828,
+      "lon": 34.081918,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "29.11.2026 19:00"
+    },
+    {
+      "name": "ERDAL ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
+      "phone": "03247412997",
+      "lat": 36.319542,
+      "lon": 33.875585,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
+    },
+    {
       "name": "DOLUNAY  ECZANESİ",
       "district": "SİLİFKE",
       "address": "GÖKSU MAH.CELAL BAYAR CAD.NO:24/C           \n          GÖKSU MH. CELAL BAYAR CD. NO:24/C",
@@ -152,22 +172,12 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "ATAKENT ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
-      "phone": "03247150020",
-      "lat": 36.415828,
-      "lon": 34.081918,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "29.11.2026 19:00"
-    },
-    {
-      "name": "ERDAL ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Taşucu Mahallesi Alayalılar Sokak No:10/A           \n          TAŞUCU ASM KARŞISI",
-      "phone": "03247412997",
-      "lat": 36.319542,
-      "lon": 33.875585,
+      "name": "ÖNDER GÜNER ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
+      "phone": "03246263301",
+      "lat": 36.926877,
+      "lon": 34.859713,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 00:00"
     },
@@ -200,16 +210,6 @@
       "lon": 34.915207,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "ÖNDER GÜNER ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MAH.TURAN CAD.FESLİ APT.NO:2           \n          ALTAYLILAR MAH. ÜLKÜKÖY ASM YANI BAYRAKLI KAVŞAK CİVARI",
-      "phone": "03246263301",
-      "lat": 36.926877,
-      "lon": 34.859713,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "MESUT  ECZANESİ",
