@@ -2,16 +2,6 @@
   "snapshot": "29.11.2026",
   "sonuc": [
     {
-      "name": "TARIM ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "NUSRATİYE MH. 5026 SK. ASİL APT. NO:34/E           \n          ESKİ DEVLET HASTANESİ ESKİ  ACİL SOKAĞI İHSANİYE ASM KARŞISICENGİZ TOPEL İLKOKULU CİVARI",
-      "phone": "03243363688",
-      "lat": 36.808944,
-      "lon": 34.62268,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
       "name": "İREM ECZANESİ",
       "district": "AKDENİZ",
       "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
@@ -28,6 +18,16 @@
       "phone": "03242321718",
       "lat": 36.807362,
       "lon": 34.635154,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "TARIM ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "NUSRATİYE MH. 5026 SK. ASİL APT. NO:34/E           \n          ESKİ DEVLET HASTANESİ ESKİ  ACİL SOKAĞI İHSANİYE ASM KARŞISICENGİZ TOPEL İLKOKULU CİVARI",
+      "phone": "03243363688",
+      "lat": 36.808944,
+      "lon": 34.62268,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
-      "name": "CADDE SAĞLIK ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MH. TÜRBE CD. NO:5A           \n          Hükümet konağı arkası",
-      "phone": "05398402662",
-      "lat": 36.606535,
-      "lon": 34.309616,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "ZEYNEL ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F           \n          MERKEZ MH. KAZIM KARABEKİR CD. NO:74/F",
@@ -80,6 +70,16 @@
       "lon": 34.303197,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "CADDE SAĞLIK ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MH. TÜRBE CD. NO:5A           \n          Hükümet konağı arkası",
+      "phone": "05398402662",
+      "lat": 36.606535,
+      "lon": 34.309616,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
     },
     {
       "name": "GÖNEN ECZANESİ",
