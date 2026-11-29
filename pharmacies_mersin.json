@@ -92,6 +92,16 @@
       "shiftend": "30.11.2026 08:00"
     },
     {
+      "name": "DEĞER ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "SEYMENLİ MH. 45102 SK. NO:4/A           \n          ÇALTANA SİTESİ YANI , TECE SAĞLIK OCAĞI KARŞISI",
+      "phone": "03245034000",
+      "lat": 36.707577,
+      "lon": 34.467625,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 00:00"
+    },
+    {
       "name": "VERA ECZANESİ",
       "district": "MEZİTLİ",
       "address": "YENİ MH. 33180 SK. LARA KONUTLARI B BLOK ALTI NO:4G           \n          MEZİTLİ KİTAPSAN ARKASI",
@@ -112,22 +122,22 @@
       "shiftend": "30.11.2026 00:00"
     },
     {
-      "name": "DEĞER ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "SEYMENLİ MH. 45102 SK. NO:4/A           \n          ÇALTANA SİTESİ YANI , TECE SAĞLIK OCAĞI KARŞISI",
-      "phone": "03245034000",
-      "lat": 36.707577,
-      "lon": 34.467625,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 00:00"
-    },
-    {
       "name": "MERKEZ ECZANESİ",
       "district": "MUT",
       "address": "PINARBASI MAH KOCAHACI SOK.NO:27/D           \n          PINARBASI MAH KOCAHACI SOK.NO.29 MUT",
       "phone": "03247741253",
       "lat": 36.644772,
       "lon": 33.438232,
+      "workdate": "29.11.2026 08:00",
+      "shiftend": "30.11.2026 08:00"
+    },
+    {
+      "name": "YERLİKAYA ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
+      "phone": "03247148802",
+      "lat": 36.343134,
+      "lon": 33.918448,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
@@ -158,16 +168,6 @@
       "phone": "03247141424",
       "lat": 36.380887,
       "lon": 33.927866,
-      "workdate": "29.11.2026 08:00",
-      "shiftend": "30.11.2026 08:00"
-    },
-    {
-      "name": "YERLİKAYA ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
-      "phone": "03247148802",
-      "lat": 36.343134,
-      "lon": 33.918448,
       "workdate": "29.11.2026 08:00",
       "shiftend": "30.11.2026 08:00"
     },
