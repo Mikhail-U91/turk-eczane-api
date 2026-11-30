@@ -2,6 +2,16 @@
   "snapshot": "30.11.2026",
   "sonuc": [
     {
+      "name": "EMEL ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. YÜCEKUL APT. NO:5/A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI YENİ MH. 5328 SK /AKDENİZ",
+      "phone": "03242335948",
+      "lat": 36.805219,
+      "lon": 34.633545,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "TÜLİN ECZANESİ",
       "district": "AKDENİZ",
       "address": "İHSANİYE MH. 113. CD. NO:19/E            \n          Su Hastanesi (Eski Gözde Hastanesi) karşısı",
@@ -20,16 +30,6 @@
       "lon": 34.646166,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "EMEL ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. YÜCEKUL APT. NO:5/A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI YENİ MH. 5328 SK /AKDENİZ",
-      "phone": "03242335948",
-      "lat": 36.805219,
-      "lon": 34.633545,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
     },
     {
       "name": "KAĞAN ECZANESİ",
