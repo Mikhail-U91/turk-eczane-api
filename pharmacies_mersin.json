@@ -92,16 +92,6 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "FARUK ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ATATÜRK MH. HAL CD. NO:3/B           \n          MEDİCALPARK HASTANESİ ACİL KARŞISI MEZİTLİ",
-      "phone": "05352567312",
-      "lat": 36.759218,
-      "lon": 34.543361,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "BETÜL ECZANESİ",
       "district": "MEZİTLİ",
       "address": "AKDENİZ MAH.39760 SOK. HEKİMOĞLU APT. NO: 5/A           \n          SAHİL MARTI OTEL IŞIKLARI KUZEYİ ŞEHİT FATİH SOYDAN ORTAOKULU DOĞUSU MEHMET  AKİF ERSOY SAĞLIK OCAĞI KARŞISI MEZİTLİ",
@@ -122,12 +112,32 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
+      "name": "FARUK ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ATATÜRK MH. HAL CD. NO:3/B           \n          MEDİCALPARK HASTANESİ ACİL KARŞISI MEZİTLİ",
+      "phone": "05352567312",
+      "lat": 36.759218,
+      "lon": 34.543361,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "BEYZA ECZANESİ",
       "district": "MUT",
       "address": "YATIRTAŞ MH. UĞUR MUMCU CD. NO:15A           \n          YATIRTAŞ MH. ESKİ DEVLET HASTANESİ KARŞISI",
       "phone": "03247741011",
       "lat": 36.640361,
       "lon": 33.433264,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "ÜNAL ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
+      "phone": "03247147559",
+      "lat": 36.381093,
+      "lon": 33.926139,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -142,12 +152,22 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
-      "name": "ÜNAL ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
-      "phone": "03247147559",
-      "lat": 36.381093,
-      "lon": 33.926139,
+      "name": "KAYA ECZANESİ",
+      "district": "TARSUS",
+      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
+      "phone": "03246260077",
+      "lat": 36.917338,
+      "lon": 34.875466,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
+      "name": "PANZADE ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+      "phone": "03246263894",
+      "lat": 36.914296,
+      "lon": 34.912728,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -172,26 +192,6 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "KAYA ECZANESİ",
-      "district": "TARSUS",
-      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
-      "phone": "03246260077",
-      "lat": 36.917338,
-      "lon": 34.875466,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "PANZADE ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
-      "phone": "03246263894",
-      "lat": 36.914296,
-      "lon": 34.912728,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "ŞEN ECZANESİ",
       "district": "TOROSLAR",
       "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
@@ -208,6 +208,16 @@
       "phone": "03243204178",
       "lat": 36.80806,
       "lon": 34.612208,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "AKDAŞ ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "Barbaros Mah.2106 Sok. No:8/3            \n          ADNAN ÖZÇELİK ORTAOKULU ÇAPRAZI YENİŞEHİR 1 NOLU ASM KARŞISI (GROSERİ ÇAPRAZ SOKAĞI)",
+      "phone": "03243271171",
+      "lat": 36.784912,
+      "lon": 34.579831,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -230,16 +240,6 @@
       "lon": 34.601586,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "AKDAŞ ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "Barbaros Mah.2106 Sok. No:8/3            \n          ADNAN ÖZÇELİK ORTAOKULU ÇAPRAZI YENİŞEHİR 1 NOLU ASM KARŞISI (GROSERİ ÇAPRAZ SOKAĞI)",
-      "phone": "03243271171",
-      "lat": 36.784912,
-      "lon": 34.579831,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
     }
   ]
 }
