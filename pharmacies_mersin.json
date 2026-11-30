@@ -92,6 +92,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "BETÜL ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "AKDENİZ MAH.39760 SOK. HEKİMOĞLU APT. NO: 5/A           \n          SAHİL MARTI OTEL IŞIKLARI KUZEYİ ŞEHİT FATİH SOYDAN ORTAOKULU DOĞUSU MEHMET  AKİF ERSOY SAĞLIK OCAĞI KARŞISI MEZİTLİ",
+      "phone": "03245023303",
+      "lat": 36.732294,
+      "lon": 34.504865,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
       "name": "MEZİTLİ ECZANESİ",
       "district": "MEZİTLİ",
       "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
@@ -112,22 +122,22 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "BETÜL ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "AKDENİZ MAH.39760 SOK. HEKİMOĞLU APT. NO: 5/A           \n          SAHİL MARTI OTEL IŞIKLARI KUZEYİ ŞEHİT FATİH SOYDAN ORTAOKULU DOĞUSU MEHMET  AKİF ERSOY SAĞLIK OCAĞI KARŞISI MEZİTLİ",
-      "phone": "03245023303",
-      "lat": 36.732294,
-      "lon": 34.504865,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
       "name": "BEYZA ECZANESİ",
       "district": "MUT",
       "address": "YATIRTAŞ MH. UĞUR MUMCU CD. NO:15A           \n          YATIRTAŞ MH. ESKİ DEVLET HASTANESİ KARŞISI",
       "phone": "03247741011",
       "lat": 36.640361,
       "lon": 33.433264,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "ÜNAL ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
+      "phone": "03247147559",
+      "lat": 36.381093,
+      "lon": 33.926139,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -142,14 +152,14 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
-      "name": "ÜNAL ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
-      "phone": "03247147559",
-      "lat": 36.381093,
-      "lon": 33.926139,
+      "name": "KAYA ECZANESİ",
+      "district": "TARSUS",
+      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
+      "phone": "03246260077",
+      "lat": 36.917338,
+      "lon": 34.875466,
       "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
+      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "PANZADE ECZANESİ",
@@ -180,16 +190,6 @@
       "lon": 34.884156,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "KAYA ECZANESİ",
-      "district": "TARSUS",
-      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
-      "phone": "03246260077",
-      "lat": 36.917338,
-      "lon": 34.875466,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "ŞEN ECZANESİ",
