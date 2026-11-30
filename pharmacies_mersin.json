@@ -92,6 +92,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "MEZİTLİ ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
+      "phone": "03243583685",
+      "lat": 36.74935,
+      "lon": 34.5289,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
       "name": "FARUK ECZANESİ",
       "district": "MEZİTLİ",
       "address": "ATATÜRK MH. HAL CD. NO:3/B           \n          MEDİCALPARK HASTANESİ ACİL KARŞISI MEZİTLİ",
@@ -108,16 +118,6 @@
       "phone": "03245023303",
       "lat": 36.732294,
       "lon": 34.504865,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "MEZİTLİ ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
-      "phone": "03243583685",
-      "lat": 36.74935,
-      "lon": 34.5289,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
     },
@@ -192,6 +192,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "ŞEN ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
+      "phone": "03244084188",
+      "lat": 36.855168,
+      "lon": 34.610456,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "BABACAN ECZANESİ",
       "district": "TOROSLAR",
       "address": "TURGUT TÜRKALP MAH.79028 SOK.NO:6            \n          TURGUT TÜRKALP MAH 10 NOLU SAĞLIK OCAĞI YANI/TOROSLAR",
@@ -202,12 +212,12 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "ŞEN ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
-      "phone": "03244084188",
-      "lat": 36.855168,
-      "lon": 34.610456,
+      "name": "AYDIN ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "AFETEVLER MH. 3190 SK. 45. CD. NO:22/A           \n          GELİŞİM KOLEJİ YOLU ÜZERİ, MEHMET AKİF ERSOY SOSYAL BİLİMLER LİSESİ DOĞUSU",
+      "phone": "03243413355",
+      "lat": 36.793425,
+      "lon": 34.556789,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -228,16 +238,6 @@
       "phone": "03243271171",
       "lat": 36.784912,
       "lon": 34.579831,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "AYDIN ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "AFETEVLER MH. 3190 SK. 45. CD. NO:22/A           \n          GELİŞİM KOLEJİ YOLU ÜZERİ, MEHMET AKİF ERSOY SOSYAL BİLİMLER LİSESİ DOĞUSU",
-      "phone": "03243413355",
-      "lat": 36.793425,
-      "lon": 34.556789,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     }
