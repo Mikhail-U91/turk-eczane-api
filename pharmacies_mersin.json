@@ -2,16 +2,6 @@
   "snapshot": "30.11.2026",
   "sonuc": [
     {
-      "name": "EMEL ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. YÜCEKUL APT. NO:5/A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI YENİ MH. 5328 SK /AKDENİZ",
-      "phone": "03242335948",
-      "lat": 36.805219,
-      "lon": 34.633545,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "TÜLİN ECZANESİ",
       "district": "AKDENİZ",
       "address": "İHSANİYE MH. 113. CD. NO:19/E            \n          Su Hastanesi (Eski Gözde Hastanesi) karşısı",
@@ -30,6 +20,16 @@
       "lon": 34.646166,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
+    },
+    {
+      "name": "EMEL ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. YÜCEKUL APT. NO:5/A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI YENİ MH. 5328 SK /AKDENİZ",
+      "phone": "03242335948",
+      "lat": 36.805219,
+      "lon": 34.633545,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
     },
     {
       "name": "KAĞAN ECZANESİ",
@@ -62,16 +62,6 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "HATİPOĞLU ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.TURBE CAD.NO:3/A\n           \n          MERKEZ MAH.TURBE CAD.NO.3/A",
-      "phone": "03245151343",
-      "lat": 36.606597,
-      "lon": 34.309568,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
       "name": "DERYA ECZANESİ",
       "district": "ERDEMLİ",
       "address": "AKDENİZ MH. YAVUZ SULTAN SELİM BULV. NO:62D           \n          ERDEMLİ DEVLET HASTANESİ BATI KÖŞESİ, ÇEVREYOLU ÜZERİ",
@@ -80,6 +70,16 @@
       "lon": 34.300218,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "HATİPOĞLU ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.TURBE CAD.NO:3/A\n           \n          MERKEZ MAH.TURBE CAD.NO.3/A",
+      "phone": "03245151343",
+      "lat": 36.606597,
+      "lon": 34.309568,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "BÜŞRA ECZANESİ",
@@ -152,26 +152,6 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
-      "name": "KAYA ECZANESİ",
-      "district": "TARSUS",
-      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
-      "phone": "03246260077",
-      "lat": 36.917338,
-      "lon": 34.875466,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "PANZADE ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
-      "phone": "03246263894",
-      "lat": 36.914296,
-      "lon": 34.912728,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "BELEN ECZANESİ",
       "district": "TARSUS",
       "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
@@ -192,12 +172,22 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "ŞEN ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
-      "phone": "03244084188",
-      "lat": 36.855168,
-      "lon": 34.610456,
+      "name": "KAYA ECZANESİ",
+      "district": "TARSUS",
+      "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
+      "phone": "03246260077",
+      "lat": 36.917338,
+      "lon": 34.875466,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
+      "name": "PANZADE ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+      "phone": "03246263894",
+      "lat": 36.914296,
+      "lon": 34.912728,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -210,6 +200,26 @@
       "lon": 34.612208,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "ŞEN ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
+      "phone": "03244084188",
+      "lat": 36.855168,
+      "lon": 34.610456,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "BURCU ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "CUMHURİYET MH. 1650 SK. SEKİZLER APT. A BLOK NO:5A           \n          SOSYETE PAZARI POZCU BOSCH BAYİ ARASI , CUMHURİYET MUHTARLIK KARŞISI",
+      "phone": "03243267378",
+      "lat": 36.785984,
+      "lon": 34.601586,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "AKDAŞ ECZANESİ",
@@ -230,16 +240,6 @@
       "lon": 34.556789,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "BURCU ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "CUMHURİYET MH. 1650 SK. SEKİZLER APT. A BLOK NO:5A           \n          SOSYETE PAZARI POZCU BOSCH BAYİ ARASI , CUMHURİYET MUHTARLIK KARŞISI",
-      "phone": "03243267378",
-      "lat": 36.785984,
-      "lon": 34.601586,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
     }
   ]
 }
