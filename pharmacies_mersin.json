@@ -2,6 +2,16 @@
   "snapshot": "30.11.2026",
   "sonuc": [
     {
+      "name": "TÜLİN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "İHSANİYE MH. 113. CD. NO:19/E            \n          Su Hastanesi (Eski Gözde Hastanesi) karşısı",
+      "phone": "03243363590",
+      "lat": 36.80759,
+      "lon": 34.618607,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "SARI ECZANESİ",
       "district": "AKDENİZ",
       "address": "SİTELER MH. 5621 SK. NO:2/A            \n          SİTELER MH. 5621 SK. NO:2/A  AKDENİZ",
@@ -18,16 +28,6 @@
       "phone": "03242335948",
       "lat": 36.805219,
       "lon": 34.633545,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "TÜLİN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "İHSANİYE MH. 113. CD. NO:19/E            \n          Su Hastanesi (Eski Gözde Hastanesi) karşısı",
-      "phone": "03243363590",
-      "lat": 36.80759,
-      "lon": 34.618607,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -132,16 +132,6 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "ÜNAL ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
-      "phone": "03247147559",
-      "lat": 36.381093,
-      "lon": 33.926139,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "MİRA ECZANESİ",
       "district": "SİLİFKE",
       "address": "TAŞUCU MH. ATATÜRK_15 SK. NO:31/A           \n          TAŞUCU KAPALI PAZAR YERİ KARŞISI",
@@ -150,6 +140,16 @@
       "lon": 33.884339,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
+    },
+    {
+      "name": "ÜNAL ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GAZİ MAH.İLHAN AKGÜN CAD. ÜNAL İŞHANI SİT. NO:10/A            \n          GAZI MAH ILHAN AKGÜN CAD.NO.12A/B",
+      "phone": "03247147559",
+      "lat": 36.381093,
+      "lon": 33.926139,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
     },
     {
       "name": "BELEN ECZANESİ",
@@ -212,6 +212,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "AYDIN ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "AFETEVLER MH. 3190 SK. 45. CD. NO:22/A           \n          GELİŞİM KOLEJİ YOLU ÜZERİ, MEHMET AKİF ERSOY SOSYAL BİLİMLER LİSESİ DOĞUSU",
+      "phone": "03243413355",
+      "lat": 36.793425,
+      "lon": 34.556789,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "BURCU ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "CUMHURİYET MH. 1650 SK. SEKİZLER APT. A BLOK NO:5A           \n          SOSYETE PAZARI POZCU BOSCH BAYİ ARASI , CUMHURİYET MUHTARLIK KARŞISI",
@@ -228,16 +238,6 @@
       "phone": "03243271171",
       "lat": 36.784912,
       "lon": 34.579831,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "AYDIN ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "AFETEVLER MH. 3190 SK. 45. CD. NO:22/A           \n          GELİŞİM KOLEJİ YOLU ÜZERİ, MEHMET AKİF ERSOY SOSYAL BİLİMLER LİSESİ DOĞUSU",
-      "phone": "03243413355",
-      "lat": 36.793425,
-      "lon": 34.556789,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     }
