@@ -2,6 +2,16 @@
   "snapshot": "30.11.2026",
   "sonuc": [
     {
+      "name": "SARI ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "SİTELER MH. 5621 SK. NO:2/A            \n          SİTELER MH. 5621 SK. NO:2/A  AKDENİZ",
+      "phone": "03243360443",
+      "lat": 36.818286,
+      "lon": 34.646166,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
       "name": "EMEL ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5328 SK. YÜCEKUL APT. NO:5/A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI YENİ MH. 5328 SK /AKDENİZ",
@@ -20,16 +30,6 @@
       "lon": 34.618607,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "SARI ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "SİTELER MH. 5621 SK. NO:2/A            \n          SİTELER MH. 5621 SK. NO:2/A  AKDENİZ",
-      "phone": "03243360443",
-      "lat": 36.818286,
-      "lon": 34.646166,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "KAĞAN ECZANESİ",
@@ -92,6 +92,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "FARUK ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ATATÜRK MH. HAL CD. NO:3/B           \n          MEDİCALPARK HASTANESİ ACİL KARŞISI MEZİTLİ",
+      "phone": "05352567312",
+      "lat": 36.759218,
+      "lon": 34.543361,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "BETÜL ECZANESİ",
       "district": "MEZİTLİ",
       "address": "AKDENİZ MAH.39760 SOK. HEKİMOĞLU APT. NO: 5/A           \n          SAHİL MARTI OTEL IŞIKLARI KUZEYİ ŞEHİT FATİH SOYDAN ORTAOKULU DOĞUSU MEHMET  AKİF ERSOY SAĞLIK OCAĞI KARŞISI MEZİTLİ",
@@ -110,16 +120,6 @@
       "lon": 34.5289,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "FARUK ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ATATÜRK MH. HAL CD. NO:3/B           \n          MEDİCALPARK HASTANESİ ACİL KARŞISI MEZİTLİ",
-      "phone": "05352567312",
-      "lat": 36.759218,
-      "lon": 34.543361,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
     },
     {
       "name": "BEYZA ECZANESİ",
@@ -212,6 +212,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "BURCU ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "CUMHURİYET MH. 1650 SK. SEKİZLER APT. A BLOK NO:5A           \n          SOSYETE PAZARI POZCU BOSCH BAYİ ARASI , CUMHURİYET MUHTARLIK KARŞISI",
+      "phone": "03243267378",
+      "lat": 36.785984,
+      "lon": 34.601586,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
+    },
+    {
       "name": "AKDAŞ ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "Barbaros Mah.2106 Sok. No:8/3            \n          ADNAN ÖZÇELİK ORTAOKULU ÇAPRAZI YENİŞEHİR 1 NOLU ASM KARŞISI (GROSERİ ÇAPRAZ SOKAĞI)",
@@ -230,16 +240,6 @@
       "lon": 34.556789,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
-    },
-    {
-      "name": "BURCU ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "CUMHURİYET MH. 1650 SK. SEKİZLER APT. A BLOK NO:5A           \n          SOSYETE PAZARI POZCU BOSCH BAYİ ARASI , CUMHURİYET MUHTARLIK KARŞISI",
-      "phone": "03243267378",
-      "lat": 36.785984,
-      "lon": 34.601586,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
     }
   ]
 }
