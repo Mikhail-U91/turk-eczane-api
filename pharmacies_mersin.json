@@ -152,6 +152,16 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
+      "name": "PANZADE ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+      "phone": "03246263894",
+      "lat": 36.914296,
+      "lon": 34.912728,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "BELEN ECZANESİ",
       "district": "TARSUS",
       "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
@@ -182,16 +192,6 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
-      "name": "PANZADE ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
-      "phone": "03246263894",
-      "lat": 36.914296,
-      "lon": 34.912728,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
-    },
-    {
       "name": "ŞEN ECZANESİ",
       "district": "TOROSLAR",
       "address": "KORUKENT MH. YAVUZ SULTAN SELİM BULV. NO:39CK           \n          ŞEHİR HASTANESİ ACİL SERVİS AMBULANS GİRİŞİ KARŞISI",
@@ -208,6 +208,16 @@
       "phone": "03243204178",
       "lat": 36.80806,
       "lon": 34.612208,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "AKDAŞ ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "Barbaros Mah.2106 Sok. No:8/3            \n          ADNAN ÖZÇELİK ORTAOKULU ÇAPRAZI YENİŞEHİR 1 NOLU ASM KARŞISI (GROSERİ ÇAPRAZ SOKAĞI)",
+      "phone": "03243271171",
+      "lat": 36.784912,
+      "lon": 34.579831,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
     },
@@ -230,16 +240,6 @@
       "lon": 34.601586,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "AKDAŞ ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "Barbaros Mah.2106 Sok. No:8/3            \n          ADNAN ÖZÇELİK ORTAOKULU ÇAPRAZI YENİŞEHİR 1 NOLU ASM KARŞISI (GROSERİ ÇAPRAZ SOKAĞI)",
-      "phone": "03243271171",
-      "lat": 36.784912,
-      "lon": 34.579831,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
     }
   ]
 }
