@@ -62,16 +62,6 @@
       "shiftend": "01.12.2026 08:00"
     },
     {
-      "name": "HATİPOĞLU ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.TURBE CAD.NO:3/A\n           \n          MERKEZ MAH.TURBE CAD.NO.3/A",
-      "phone": "03245151343",
-      "lat": 36.606597,
-      "lon": 34.309568,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 00:00"
-    },
-    {
       "name": "DERYA ECZANESİ",
       "district": "ERDEMLİ",
       "address": "AKDENİZ MH. YAVUZ SULTAN SELİM BULV. NO:62D           \n          ERDEMLİ DEVLET HASTANESİ BATI KÖŞESİ, ÇEVREYOLU ÜZERİ",
@@ -80,6 +70,16 @@
       "lon": 34.300218,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 08:00"
+    },
+    {
+      "name": "HATİPOĞLU ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.TURBE CAD.NO:3/A\n           \n          MERKEZ MAH.TURBE CAD.NO.3/A",
+      "phone": "03245151343",
+      "lat": 36.606597,
+      "lon": 34.309568,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 00:00"
     },
     {
       "name": "BÜŞRA ECZANESİ",
@@ -152,6 +152,16 @@
       "shiftend": "01.12.2026 00:00"
     },
     {
+      "name": "YENİ NOKAY ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖĞRETMENLER MH. RASİM DOKUR BULV. NO:2/C           \n          STADYUM CADDESİ KIZ MESLEK LİSESİ KARŞISI",
+      "phone": "03246137373",
+      "lat": 36.916233,
+      "lon": 34.884156,
+      "workdate": "30.11.2026 18:00",
+      "shiftend": "01.12.2026 08:00"
+    },
+    {
       "name": "KAYA ECZANESİ",
       "district": "TARSUS",
       "address": "MİTHATPAŞA MH. MEHMET AKİF ERSOY CD. NO:26/A",
@@ -180,16 +190,6 @@
       "lon": 34.853183,
       "workdate": "30.11.2026 18:00",
       "shiftend": "01.12.2026 00:00"
-    },
-    {
-      "name": "YENİ NOKAY ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖĞRETMENLER MH. RASİM DOKUR BULV. NO:2/C           \n          STADYUM CADDESİ KIZ MESLEK LİSESİ KARŞISI",
-      "phone": "03246137373",
-      "lat": 36.916233,
-      "lon": 34.884156,
-      "workdate": "30.11.2026 18:00",
-      "shiftend": "01.12.2026 08:00"
     },
     {
       "name": "ŞEN ECZANESİ",
