@@ -109,7 +109,7 @@
       "lat": 36.757873,
       "lon": 34.542614,
       "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00 nöbet��idir."
+      "shiftend": "06.12.2026 08:00"
     },
     {
       "name": "AZRA ECZANESİ",
@@ -128,16 +128,6 @@
       "phone": "03247747191",
       "lat": 36.635849,
       "lon": 33.439814,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YERLİKAYA ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
-      "phone": "03247148802",
-      "lat": 36.343134,
-      "lon": 33.918448,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
     },
@@ -168,6 +158,16 @@
       "phone": "03247143360",
       "lat": 36.380881,
       "lon": 33.927813,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "YERLİKAYA ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
+      "phone": "03247148802",
+      "lat": 36.343134,
+      "lon": 33.918448,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
     },
