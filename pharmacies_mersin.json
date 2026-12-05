@@ -62,16 +62,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "GÜL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
-      "phone": "03245152552",
-      "lat": 36.605138,
-      "lon": 34.313676,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "BEGÜM ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH. KAZIM  KARABEKİR CAD. MUSTAFA AKSAY APT. NO: 15/A           \n          BOL KEPÇE KEBAP ÇORBA SALONU YANI",
@@ -82,6 +72,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "GÜL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
+      "phone": "03245152552",
+      "lat": 36.605138,
+      "lon": 34.313676,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
+    },
+    {
       "name": "YENİ ŞİFA ECZANESİ",
       "district": "GÜLNAR",
       "address": "SARAY MAH.AKKAVAK CAD. NO:12/ABC           \n          SARAY MAHALLESİ AKKAVAK CADDESİ NO:12/ABC",
@@ -90,6 +90,16 @@
       "lon": 33.40321,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "AZRA ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
+      "phone": "05330321776",
+      "lat": 36.708106,
+      "lon": 34.467704,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "ÖZGE GÖKMEN ECZANESİ",
@@ -109,17 +119,7 @@
       "lat": 36.757873,
       "lon": 34.542614,
       "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00 nöbet��idir."
-    },
-    {
-      "name": "AZRA ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
-      "phone": "05330321776",
-      "lat": 36.708106,
-      "lon": 34.467704,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 00:00"
+      "shiftend": "06.12.2026 08:00"
     },
     {
       "name": "TUĞBA ECZANESİ",
@@ -172,6 +172,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "ESİN ECZANESİ",
+      "district": "TARSUS",
+      "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
+      "phone": "03246135755",
+      "lat": 36.917622,
+      "lon": 34.887073,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
       "name": "YUSUF YÜKSEK ECZANESİ",
       "district": "TARSUS",
       "address": "TEKKE MH. TÜRKMENİSTAN CD. NO: 58BI           \n          YENİ DEVLET HASTANESİ ANA KAPI POLİKLİNİKLER KARŞISI",
@@ -202,16 +212,6 @@
       "shiftend": "06.12.2026 00:00"
     },
     {
-      "name": "ESİN ECZANESİ",
-      "district": "TARSUS",
-      "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
-      "phone": "03246135755",
-      "lat": 36.917622,
-      "lon": 34.887073,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
       "name": "FİDAN ECZANESİ",
       "district": "TOROSLAR",
       "address": "MİTHAT TOROĞLU MH. KUVAYİ MİLLİYE BULV. NO:282B           \n          2. ÇEVRE YOLU ANIT KAVŞAĞI ÜZERİ TOROSLAR",
@@ -232,6 +232,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "YUNUS ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
+      "phone": "03243272275",
+      "lat": 36.790129,
+      "lon": 34.587507,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
       "name": "ANATOLİA ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "ÇİFTLİKKÖY MH. MİMAR SİNAN CD. PARADİSE HOMES SİTESİ D BLOK NO:24/1            \n          ÇİFTLİKKÖY MH. MİMAR SİNAN CD. (MERSİN ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ ACİL KARŞISI) /YENİŞEHİR",
@@ -248,16 +258,6 @@
       "phone": "03244732333",
       "lat": 36.815763,
       "lon": 34.573948,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YUNUS ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
-      "phone": "03243272275",
-      "lat": 36.790129,
-      "lon": 34.587507,
       "workdate": "05.12.2026 13:00",
       "shiftend": "06.12.2026 08:00"
     }
