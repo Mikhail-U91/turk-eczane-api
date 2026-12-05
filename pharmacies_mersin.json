@@ -62,16 +62,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "GÜL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
-      "phone": "03245152552",
-      "lat": 36.605138,
-      "lon": 34.313676,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "BEGÜM ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH. KAZIM  KARABEKİR CAD. MUSTAFA AKSAY APT. NO: 15/A           \n          BOL KEPÇE KEBAP ÇORBA SALONU YANI",
@@ -80,6 +70,16 @@
       "lon": 34.306237,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "GÜL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
+      "phone": "03245152552",
+      "lat": 36.605138,
+      "lon": 34.313676,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "YENİ ŞİFA ECZANESİ",
@@ -132,6 +132,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
+    },
+    {
       "name": "ATAKENT ECZANESİ",
       "district": "SİLİFKE",
       "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
@@ -160,16 +170,6 @@
       "lon": 33.918448,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "YUSUF YÜKSEK ECZANESİ",
