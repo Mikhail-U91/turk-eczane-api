@@ -92,6 +92,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "AZRA ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
+      "phone": "05330321776",
+      "lat": 36.708106,
+      "lon": 34.467704,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 00:00"
+    },
+    {
       "name": "ÖZGE GÖKMEN ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. 52081 SK. NO:3A           \n          KUYULUK YOLU - BİM MARKET ARKASI RAİN 10 HACI ÖZEL SİTESİ ALTI- OSMANGAZİ ASM CİVARI - MEZİTLİ",
@@ -112,22 +122,22 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "AZRA ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
-      "phone": "05330321776",
-      "lat": 36.708106,
-      "lon": 34.467704,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "TUĞBA ECZANESİ",
       "district": "MUT",
       "address": "KÜLTÜR MAH.ELBEYLİ CAD.NO:11/A           \n          KÜLTÜR MH. ELBEYLİ CD. NO:11/A",
       "phone": "03247747191",
       "lat": 36.635849,
       "lon": 33.439814,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "YERLİKAYA ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
+      "phone": "03247148802",
+      "lat": 36.343134,
+      "lon": 33.918448,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
     },
@@ -158,16 +168,6 @@
       "phone": "03247143360",
       "lat": 36.380881,
       "lon": 33.927813,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YERLİKAYA ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
-      "phone": "03247148802",
-      "lat": 36.343134,
-      "lon": 33.918448,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
     },
@@ -232,6 +232,16 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
+      "name": "YUNUS ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
+      "phone": "03243272275",
+      "lat": 36.790129,
+      "lon": 34.587507,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
       "name": "ANATOLİA ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "ÇİFTLİKKÖY MH. MİMAR SİNAN CD. PARADİSE HOMES SİTESİ D BLOK NO:24/1            \n          ÇİFTLİKKÖY MH. MİMAR SİNAN CD. (MERSİN ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ ACİL KARŞISI) /YENİŞEHİR",
@@ -248,16 +258,6 @@
       "phone": "03244732333",
       "lat": 36.815763,
       "lon": 34.573948,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YUNUS ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
-      "phone": "03243272275",
-      "lat": 36.790129,
-      "lon": 34.587507,
       "workdate": "05.12.2026 13:00",
       "shiftend": "06.12.2026 08:00"
     }
