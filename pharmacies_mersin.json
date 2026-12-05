@@ -62,16 +62,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "GÜL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
-      "phone": "03245152552",
-      "lat": 36.605138,
-      "lon": 34.313676,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "BEGÜM ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH. KAZIM  KARABEKİR CAD. MUSTAFA AKSAY APT. NO: 15/A           \n          BOL KEPÇE KEBAP ÇORBA SALONU YANI",
@@ -80,6 +70,16 @@
       "lon": 34.306237,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "GÜL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
+      "phone": "03245152552",
+      "lat": 36.605138,
+      "lon": 34.313676,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "YENİ ŞİFA ECZANESİ",
@@ -172,26 +172,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "SELÇUK  ECZANESİ",
-      "district": "TARSUS",
-      "address": "ESKİÖMERLİ MAH. İSTİKLAL CAD.ÖZKÜÇÜK APT. NO:50           \n          Eski Ömerli Mah.İstiklal cad.50/B Kızılay civarı",
-      "phone": "03246139276",
-      "lat": 36.920609,
-      "lon": 34.891606,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
-      "name": "HALK ECZANESİ",
-      "district": "TARSUS",
-      "address": "ANIT MH. 321 SK. NO:18/A           \n          ANIT ASM KARŞISI",
-      "phone": "03246137676",
-      "lat": 36.920426,
-      "lon": 34.877821,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "ESİN ECZANESİ",
       "district": "TARSUS",
       "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
@@ -210,6 +190,26 @@
       "lon": 34.91269,
       "workdate": "05.12.2026 08:00",
       "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "SELÇUK  ECZANESİ",
+      "district": "TARSUS",
+      "address": "ESKİÖMERLİ MAH. İSTİKLAL CAD.ÖZKÜÇÜK APT. NO:50           \n          Eski Ömerli Mah.İstiklal cad.50/B Kızılay civarı",
+      "phone": "03246139276",
+      "lat": 36.920609,
+      "lon": 34.891606,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
+    },
+    {
+      "name": "HALK ECZANESİ",
+      "district": "TARSUS",
+      "address": "ANIT MH. 321 SK. NO:18/A           \n          ANIT ASM KARŞISI",
+      "phone": "03246137676",
+      "lat": 36.920426,
+      "lon": 34.877821,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "FİDAN ECZANESİ",
