@@ -92,16 +92,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "AZRA ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
-      "phone": "05330321776",
-      "lat": 36.708106,
-      "lon": 34.467704,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 00:00"
-    },
-    {
       "name": "ÖZGE GÖKMEN ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. 52081 SK. NO:3A           \n          KUYULUK YOLU - BİM MARKET ARKASI RAİN 10 HACI ÖZEL SİTESİ ALTI- OSMANGAZİ ASM CİVARI - MEZİTLİ",
@@ -120,6 +110,16 @@
       "lon": 34.542614,
       "workdate": "05.12.2026 13:00",
       "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "AZRA ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
+      "phone": "05330321776",
+      "lat": 36.708106,
+      "lon": 34.467704,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 00:00"
     },
     {
       "name": "TUĞBA ECZANESİ",
