@@ -172,16 +172,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "ESİN ECZANESİ",
-      "district": "TARSUS",
-      "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
-      "phone": "03246135755",
-      "lat": 36.917622,
-      "lon": 34.887073,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
       "name": "YUSUF YÜKSEK ECZANESİ",
       "district": "TARSUS",
       "address": "TEKKE MH. TÜRKMENİSTAN CD. NO: 58BI           \n          YENİ DEVLET HASTANESİ ANA KAPI POLİKLİNİKLER KARŞISI",
@@ -212,6 +202,16 @@
       "shiftend": "06.12.2026 00:00"
     },
     {
+      "name": "ESİN ECZANESİ",
+      "district": "TARSUS",
+      "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
+      "phone": "03246135755",
+      "lat": 36.917622,
+      "lon": 34.887073,
+      "workdate": "05.12.2026 08:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
       "name": "FİDAN ECZANESİ",
       "district": "TOROSLAR",
       "address": "MİTHAT TOROĞLU MH. KUVAYİ MİLLİYE BULV. NO:282B           \n          2. ÇEVRE YOLU ANIT KAVŞAĞI ÜZERİ TOROSLAR",
@@ -232,16 +232,6 @@
       "shiftend": "06.12.2026 08:00"
     },
     {
-      "name": "ÇEKO ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "FUAT MOREL MH. 2894 SK. NO: 26B           \n          FUAT MOREL MH. 2894 SK. NO: 26B YAŞAR CAM KARŞISI",
-      "phone": "03244732333",
-      "lat": 36.815763,
-      "lon": 34.573948,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
       "name": "YUNUS ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
@@ -258,6 +248,16 @@
       "phone": "03245023779",
       "lat": 36.785634,
       "lon": 34.540048,
+      "workdate": "05.12.2026 13:00",
+      "shiftend": "06.12.2026 08:00"
+    },
+    {
+      "name": "ÇEKO ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "FUAT MOREL MH. 2894 SK. NO: 26B           \n          FUAT MOREL MH. 2894 SK. NO: 26B YAŞAR CAM KARŞISI",
+      "phone": "03244732333",
+      "lat": 36.815763,
+      "lon": 34.573948,
       "workdate": "05.12.2026 13:00",
       "shiftend": "06.12.2026 08:00"
     }
