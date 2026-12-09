@@ -152,16 +152,6 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "ÇAKIR ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
-      "phone": "03246130062",
-      "lat": 36.909195,
-      "lon": 34.883232,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "GÜLŞAH ECZANESİ",
       "district": "TARSUS",
       "address": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31           \n          Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
@@ -192,6 +182,16 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
+      "name": "ÇAKIR ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246130062",
+      "lat": 36.909195,
+      "lon": 34.883232,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
       "name": "POLAT ECZANESİ",
       "district": "TOROSLAR",
       "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
@@ -212,6 +212,16 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
+      "name": "YENİŞEHİR ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
+      "phone": "03243265004",
+      "lat": 36.783504,
+      "lon": 34.604005,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
       "name": "KÜBRA ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "ÇİFTLİKKÖY MH. MİMAR SİNAN CD. PARADİSE HOMES C BLOK NO:24CD           \n          MERSİN ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ KARŞISI",
@@ -230,16 +240,6 @@
       "lon": 34.592384,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "YENİŞEHİR ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
-      "phone": "03243265004",
-      "lat": 36.783504,
-      "lon": 34.604005,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
     }
   ]
 }
