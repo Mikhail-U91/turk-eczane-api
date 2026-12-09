@@ -1,125 +1,125 @@
 {
-  "snapshot": "05.12.2026",
+  "snapshot": "09.12.2026",
   "sonuc": [
     {
-      "name": "NİDA ECZANESİ",
+      "name": "MERİÇ ECZANESİ",
       "district": "AKDENİZ",
-      "address": "HAL MH. 6040 SK. NO:3           \n          YENİ SEBZE HALİ CİVARI, TOPTANCILAR SİTESİ KARŞISI",
-      "phone": "03242343477",
-      "lat": 36.823674,
-      "lon": 34.653538,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 00:00"
+      "address": "YENİ MH. 5314 SK. NO:14A           \n          TOROS DEVLET HASTANESİ (ESKİ SSK HASTANESİ) POLİKLİNİK GİRİŞİKARŞISI/AKDENİZ",
+      "phone": "03242371874",
+      "lat": 36.807409,
+      "lon": 34.635095,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "YENİ MAHALLE ECZANESİ",
+      "name": "ZÜMRÜT ECZANESİ",
       "district": "AKDENİZ",
-      "address": "YENİ MAH.5315 SOK.NO:15/B           \n          TOROS DEVLET. HAST. ACİL CİVARI - YENİ MH. SAĞLIK OCAĞI KÖŞESİ /AKDENİZ",
-      "phone": "03242393272",
-      "lat": 36.80509,
-      "lon": 34.63217,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "IHSANiYE MAH.KUVAiMiLLiYE CAD.NO:185/A            \n          ESKİ DEVLET HASTANESİ KARŞISI NO:185/A/AKDENİZ",
+      "phone": "03243371975",
+      "lat": 36.80985,
+      "lon": 34.620492,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "PERİM ECZANESİ",
+      "name": "JİYAN ECZANESİ",
       "district": "AKDENİZ",
-      "address": "NUSRATİYE MH. 5026 SK. 36/A           \n          AKDENİZ NUSRATİYE ASM VE GÖÇMEN SAĞLIĞI MERKEZİ KARŞISI",
-      "phone": "03242380016",
-      "lat": 36.809032,
-      "lon": 34.622553,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
+      "phone": "03242342078",
+      "lat": 36.825434,
+      "lon": 34.64218,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "SİNANOĞLU ECZANESİ",
+      "name": "YÜCEL ECZANESİ",
       "district": "ANAMUR",
-      "address": "SARAY MAH.BANKALAR CAD.NO.2/C           \n          SARAY MAH. BANKALAR CAD.NO.81",
-      "phone": "03248141256",
-      "lat": 36.079187,
-      "lon": 32.830054,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "SARAY MAH. AKDENIZ.CAD.NO:35/A            \n          SARAY.MAHALLESI AKDENIZ.CAD.NO.35/A",
+      "phone": "03248166557",
+      "lat": 36.077537,
+      "lon": 32.832942,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "DEVA ECZANESİ",
+      "name": "ÜNAL   ECZANESİ",
       "district": "AYDINCIK",
-      "address": "CUMHURIYET MAH. KENAN EVREN CD. NO:1/C           \n          AYDINCIK DEVLET HASTANESİ KARŞISI",
-      "phone": "03248412224",
-      "lat": 36.152833,
-      "lon": 33.338789,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "CUMHURİYET MAH. BARBOROS CD.NO:3/B            \n          AYDINCIK DEVLET HASTANESİ KARŞISI",
+      "phone": "05538413084",
+      "lat": 36.152856,
+      "lon": 33.339095,
+      "workdate": "09.12.2026 17:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ATALAY ECZANESİ",
+      "name": "NİL ECZANESİ",
       "district": "BOZYAZI",
-      "address": "MERKEZ MAH. SAĞLIK SK. NO:10/B           \n          MERKEZ  MH. SAGLIK OCAGI ÖZCAN ÇETINKAYA AP.NO:10/A",
-      "phone": "03248513399",
-      "lat": 36.106187,
-      "lon": 32.970492,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "MERKEZ MH. SAĞLIK SK. NO:8/B           \n          MERKEZ MH. SAĞLIK SK. NO:8/7",
+      "phone": "03248516988",
+      "lat": 36.106045,
+      "lon": 32.970603,
+      "workdate": "09.12.2026 17:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "BEGÜM ECZANESİ",
+      "name": "ESEN ECZANESİ",
       "district": "ERDEMLİ",
-      "address": "MERKEZ MAH. KAZIM  KARABEKİR CAD. MUSTAFA AKSAY APT. NO: 15/A           \n          BOL KEPÇE KEBAP ÇORBA SALONU YANI",
-      "phone": "03245156707",
-      "lat": 36.60591,
-      "lon": 34.306237,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "Merkez Mh. İbni Sina Cd. No:13/B            \n          İBNİ SİNA CD. ÖZEL YENİŞEHİR HASTANESİ YANI",
+      "phone": "03245161700",
+      "lat": 36.605539,
+      "lon": 34.312688,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "GÜL ECZANESİ",
+      "name": "ŞAHMAN ECZANESİ",
       "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURRAHMAN ŞEVKİ CAD.NO:19/A            \n          MERKEZ MAH. ABDURRAHMAN ŞEVK CD 19/A  MÜFTÜLÜK YANI ÖZEL YENİŞEHİR HASTANESİ KARŞISI",
-      "phone": "03245152552",
-      "lat": 36.605138,
-      "lon": 34.313676,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
+      "address": "AKDENİZ MH. KAZIM KARABEKİR CD. NO:51/A           \n          AKDENİZ MH. KAZIM KARABEKİR CD. NO:51/A",
+      "phone": "03245151622",
+      "lat": 36.609047,
+      "lon": 34.303519,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "YENİ ŞİFA ECZANESİ",
+      "name": "GÜLNAR ECZANESİ",
       "district": "GÜLNAR",
-      "address": "SARAY MAH.AKKAVAK CAD. NO:12/ABC           \n          SARAY MAHALLESİ AKKAVAK CADDESİ NO:12/ABC",
-      "phone": "03247517062",
-      "lat": 36.338405,
-      "lon": 33.40321,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "AKDENİZ MH. KÖY HİZMETLERİ SK. NO:1C           \n          GÜLNAR DEVLET HASTANESİ KARŞISI",
+      "phone": "03247517007",
+      "lat": 36.323313,
+      "lon": 33.411885,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "AZRA ECZANESİ",
+      "name": "ESİN ECZANESİ",
       "district": "MEZİTLİ",
-      "address": "SEYMENLİ MH. 45101 SK. NO:3A           \n          TECE SAĞLIK OCAĞI KARŞISI",
-      "phone": "05330321776",
-      "lat": 36.708106,
-      "lon": 34.467704,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 00:00"
+      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
+      "phone": "03243588451",
+      "lat": 36.760026,
+      "lon": 34.511904,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "ÖZGE GÖKMEN ECZANESİ",
+      "name": "ARZU ECZANESİ",
       "district": "MEZİTLİ",
-      "address": "MERKEZ MH. 52081 SK. NO:3A           \n          KUYULUK YOLU - BİM MARKET ARKASI RAİN 10 HACI ÖZEL SİTESİ ALTI- OSMANGAZİ ASM CİVARI - MEZİTLİ",
-      "phone": "05455923332",
-      "lat": 36.750587,
-      "lon": 34.520894,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "MERKEZ MH. 52136 SK. NO:1/A           \n          GMK BULV. SOLİ IŞIKLARI VARMADAN ENGLİSH HOME MAĞAZASI YANI",
+      "phone": "05320157490",
+      "lat": 36.738034,
+      "lon": 34.516609,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "BABİL ECZANESİ",
+      "name": "MERVE  ECZANESİ",
       "district": "MEZİTLİ",
-      "address": "ATATÜRK MH. SANAYİ CD. NO:2A           \n          GMK.BLV.BABİL KAVŞAĞI SANAYİ GİRİŞİ/MEZİTLİ",
-      "phone": "03243592666",
-      "lat": 36.757873,
-      "lon": 34.542614,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "YENİ MH. 33163 SK. GÜL CD. MIZRAK 26 APT. NO:24           \n          YENİ MH. 33163 SK. CİTY HOSPİTAL (ESKİ DUYGU TIP MERKEZİ) ARKA ÇAPRAZI MEZİTLİ",
+      "phone": "03249994565",
+      "lat": 36.752208,
+      "lon": 34.536177,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
       "name": "TUĞBA ECZANESİ",
@@ -128,8 +128,8 @@
       "phone": "03247747191",
       "lat": 36.635849,
       "lon": 33.439814,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
       "name": "ATLAS ECZANESİ",
@@ -138,128 +138,108 @@
       "phone": "03247412368",
       "lat": 36.317974,
       "lon": 33.877737,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "ATAKENT ECZANESİ",
+      "name": "GAZNELİ ECZANESİ",
       "district": "SİLİFKE",
-      "address": "ATAKENT MH. ALPARSLAN TÜRKEŞ BULV. NO:86/AB           \n          ATAKENT MH. ALPARSLAN TÜRKEŞ BULV.  SUSANOĞLU HALK PLAJI KARŞISI",
-      "phone": "03247150020",
-      "lat": 36.415828,
-      "lon": 34.081918,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "05.12.2026 19:00"
+      "address": "Göksu Mah. Atatürk Bulv. Çamlık Apt.  No:35/B           \n          GÖKSU MH. ATATÜRK BULV. ÇAMLIK APT.  NO:35/B",
+      "phone": "03247146664",
+      "lat": 36.380356,
+      "lon": 33.930805,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "OĞUZ ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Göksu Mah. Celal Bayar Cad. No:24/B            \n          GÖKSU MAH. CELAL BAYAR CAD. NO:24/B",
-      "phone": "03247143360",
-      "lat": 36.380881,
-      "lon": 33.927813,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YERLİKAYA ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CD. NO:4/B           \n          BURUNUCU MH.NO: 437/2",
-      "phone": "03247148802",
-      "lat": 36.343134,
-      "lon": 33.918448,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
-    },
-    {
-      "name": "YUSUF YÜKSEK ECZANESİ",
+      "name": "ÇAKIR ECZANESİ",
       "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO: 58BI           \n          YENİ DEVLET HASTANESİ ANA KAPI POLİKLİNİKLER KARŞISI",
-      "phone": "05335058633",
-      "lat": 36.914281,
-      "lon": 34.91269,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246130062",
+      "lat": 36.909195,
+      "lon": 34.883232,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "SELÇUK  ECZANESİ",
+      "name": "GÜLŞAH ECZANESİ",
       "district": "TARSUS",
-      "address": "ESKİÖMERLİ MAH. İSTİKLAL CAD.ÖZKÜÇÜK APT. NO:50           \n          Eski Ömerli Mah.İstiklal cad.50/B Kızılay civarı",
-      "phone": "03246139276",
-      "lat": 36.920609,
-      "lon": 34.891606,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
+      "address": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31           \n          Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
+      "phone": "03246271355",
+      "lat": 36.940593,
+      "lon": 34.87238,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "HALK ECZANESİ",
+      "name": "EMEL ECZANESİ",
       "district": "TARSUS",
-      "address": "ANIT MH. 321 SK. NO:18/A           \n          ANIT ASM KARŞISI",
-      "phone": "03246137676",
-      "lat": 36.920426,
-      "lon": 34.877821,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 00:00"
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58CE           \n          TARSUS DEVLET HASTANESİ KARŞISI",
+      "phone": "03246146263",
+      "lat": 36.914258,
+      "lon": 34.912932,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ESİN ECZANESİ",
+      "name": "MAVİ ECZANESİ",
       "district": "TARSUS",
-      "address": "Yeni Ömerli Mah.Atatürk Cad.Eliyeşil Apt. No:1/8            \n          Tarsus parkı,Halk Eğt.Mer.karşısı",
-      "phone": "03246135755",
-      "lat": 36.917622,
-      "lon": 34.887073,
-      "workdate": "05.12.2026 08:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
+      "phone": "03245040744",
+      "lat": 36.912445,
+      "lon": 34.867293,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "FİDAN ECZANESİ",
+      "name": "POLAT ECZANESİ",
       "district": "TOROSLAR",
-      "address": "MİTHAT TOROĞLU MH. KUVAYİ MİLLİYE BULV. NO:282B           \n          2. ÇEVRE YOLU ANIT KAVŞAĞI ÜZERİ TOROSLAR",
-      "phone": "05308859330",
-      "lat": 36.821156,
-      "lon": 34.610277,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
+      "phone": "03242230888",
+      "lat": 36.84891,
+      "lon": 34.610534,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "LİDA ECZANESİ",
+      "name": "SEVİ ECZANESİ",
       "district": "TOROSLAR",
-      "address": "KORUKENT MH. 96015 SK. NO:15/A           \n          KORUKENT MH. 96013 SK. MERSİN ŞEHİR HASTANESİ CİVARI TOKİ EVLERİ KARŞISI, TOKİ CAMİİ ÜZERİ TOROSLAR",
-      "phone": "03242372817",
-      "lat": 36.851194,
-      "lon": 34.607191,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
+      "phone": "03243223346",
+      "lat": 36.813893,
+      "lon": 34.628889,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ANATOLİA ECZANESİ",
+      "name": "KÜBRA ECZANESİ",
       "district": "YENİŞEHİR",
-      "address": "ÇİFTLİKKÖY MH. MİMAR SİNAN CD. PARADİSE HOMES SİTESİ D BLOK NO:24/1            \n          ÇİFTLİKKÖY MH. MİMAR SİNAN CD. (MERSİN ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ ACİL KARŞISI) /YENİŞEHİR",
-      "phone": "03245023779",
-      "lat": 36.785634,
-      "lon": 34.540048,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "ÇİFTLİKKÖY MH. MİMAR SİNAN CD. PARADİSE HOMES C BLOK NO:24CD           \n          MERSİN ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ KARŞISI",
+      "phone": "03242904635",
+      "lat": 36.785886,
+      "lon": 34.539925,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ÇEKO ECZANESİ",
+      "name": "DOĞA ECZANESİ",
       "district": "YENİŞEHİR",
-      "address": "FUAT MOREL MH. 2894 SK. NO: 26B           \n          FUAT MOREL MH. 2894 SK. NO: 26B YAŞAR CAM KARŞISI",
-      "phone": "03244732333",
-      "lat": 36.815763,
-      "lon": 34.573948,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "GÜVENEVLER MAH 1.CAD.CIHAN SAFAK APT.NO:27-2/B            \n          GÜVENEVLER MAH.GÜVEN SİTESİ KARŞISI FORUM DOĞU TRF 1.CD. 4 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
+      "phone": "03243285493",
+      "lat": 36.78561,
+      "lon": 34.592384,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "YUNUS ECZANESİ",
+      "name": "YENİŞEHİR ECZANESİ",
       "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH.1953 SK. UTKU SİTESİ A BLOK NO:14/AA           \n          GÜVENEVLER MH.1951 SK.FORUM YAŞAM HASTANESİACİL KARŞISI/YENİŞEHİR",
-      "phone": "03243272275",
-      "lat": 36.790129,
-      "lon": 34.587507,
-      "workdate": "05.12.2026 13:00",
-      "shiftend": "06.12.2026 08:00"
+      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
+      "phone": "03243265004",
+      "lat": 36.783504,
+      "lon": 34.604005,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     }
   ]
 }
