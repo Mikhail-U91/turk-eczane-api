@@ -2,6 +2,16 @@
   "snapshot": "09.12.2026",
   "sonuc": [
     {
+      "name": "ZÜMRÜT ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "IHSANiYE MAH.KUVAiMiLLiYE CAD.NO:185/A            \n          ESKİ DEVLET HASTANESİ KARŞISI NO:185/A/AKDENİZ",
+      "phone": "03243371975",
+      "lat": 36.80985,
+      "lon": 34.620492,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
       "name": "JİYAN ECZANESİ",
       "district": "AKDENİZ",
       "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
@@ -18,16 +28,6 @@
       "phone": "03242371874",
       "lat": 36.807409,
       "lon": 34.635095,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "ZÜMRÜT ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "IHSANiYE MAH.KUVAiMiLLiYE CAD.NO:185/A            \n          ESKİ DEVLET HASTANESİ KARŞISI NO:185/A/AKDENİZ",
-      "phone": "03243371975",
-      "lat": 36.80985,
-      "lon": 34.620492,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -92,16 +92,6 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ESİN ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
-      "phone": "03243588451",
-      "lat": 36.760026,
-      "lon": 34.511904,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "ARZU ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. 52136 SK. NO:1/A           \n          GMK BULV. SOLİ IŞIKLARI VARMADAN ENGLİSH HOME MAĞAZASI YANI",
@@ -122,6 +112,16 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
+      "name": "ESİN ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
+      "phone": "03243588451",
+      "lat": 36.760026,
+      "lon": 34.511904,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
       "name": "TUĞBA ECZANESİ",
       "district": "MUT",
       "address": "KÜLTÜR MAH.ELBEYLİ CAD.NO:11/A           \n          KÜLTÜR MH. ELBEYLİ CD. NO:11/A",
@@ -130,16 +130,6 @@
       "lon": 33.439814,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "GAZNELİ ECZANESİ",
@@ -152,14 +142,14 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ÇAKIR ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
-      "phone": "03246130062",
-      "lat": 36.909195,
-      "lon": 34.883232,
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
       "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "GÜLŞAH ECZANESİ",
@@ -192,12 +182,12 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "SEVİ ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
-      "phone": "03243223346",
-      "lat": 36.813893,
-      "lon": 34.628889,
+      "name": "ÇAKIR ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246130062",
+      "lat": 36.909195,
+      "lon": 34.883232,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -210,6 +200,26 @@
       "lon": 34.610534,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "SEVİ ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
+      "phone": "03243223346",
+      "lat": 36.813893,
+      "lon": 34.628889,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "YENİŞEHİR ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
+      "phone": "03243265004",
+      "lat": 36.783504,
+      "lon": 34.604005,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "KÜBRA ECZANESİ",
@@ -230,16 +240,6 @@
       "lon": 34.592384,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "YENİŞEHİR ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
-      "phone": "03243265004",
-      "lat": 36.783504,
-      "lon": 34.604005,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
     }
   ]
 }
