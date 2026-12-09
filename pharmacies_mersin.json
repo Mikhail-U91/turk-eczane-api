@@ -132,16 +132,6 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "GAZNELİ ECZANESİ",
       "district": "SİLİFKE",
       "address": "Göksu Mah. Atatürk Bulv. Çamlık Apt.  No:35/B           \n          GÖKSU MH. ATATÜRK BULV. ÇAMLIK APT.  NO:35/B",
@@ -150,6 +140,16 @@
       "lon": 33.930805,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "ÇAKIR ECZANESİ",
