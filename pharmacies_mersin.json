@@ -92,16 +92,6 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ESİN ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
-      "phone": "03243588451",
-      "lat": 36.760026,
-      "lon": 34.511904,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "ARZU ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. 52136 SK. NO:1/A           \n          GMK BULV. SOLİ IŞIKLARI VARMADAN ENGLİSH HOME MAĞAZASI YANI",
@@ -120,6 +110,16 @@
       "lon": 34.536177,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "ESİN ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
+      "phone": "03243588451",
+      "lat": 36.760026,
+      "lon": 34.511904,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "TUĞBA ECZANESİ",
