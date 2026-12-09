@@ -2,16 +2,6 @@
   "snapshot": "09.12.2026",
   "sonuc": [
     {
-      "name": "JİYAN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
-      "phone": "03242342078",
-      "lat": 36.825434,
-      "lon": 34.64218,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "MERİÇ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5314 SK. NO:14A           \n          TOROS DEVLET HASTANESİ (ESKİ SSK HASTANESİ) POLİKLİNİK GİRİŞİKARŞISI/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.620492,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "JİYAN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
+      "phone": "03242342078",
+      "lat": 36.825434,
+      "lon": 34.64218,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "YÜCEL ECZANESİ",
@@ -132,16 +132,6 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "GAZNELİ ECZANESİ",
       "district": "SİLİFKE",
       "address": "Göksu Mah. Atatürk Bulv. Çamlık Apt.  No:35/B           \n          GÖKSU MH. ATATÜRK BULV. ÇAMLIK APT.  NO:35/B",
@@ -150,6 +140,16 @@
       "lon": 33.930805,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "ÇAKIR ECZANESİ",
@@ -192,22 +192,22 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "SEVİ ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
-      "phone": "03243223346",
-      "lat": 36.813893,
-      "lon": 34.628889,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "POLAT ECZANESİ",
       "district": "TOROSLAR",
       "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
       "phone": "03242230888",
       "lat": 36.84891,
       "lon": 34.610534,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "SEVİ ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
+      "phone": "03243223346",
+      "lat": 36.813893,
+      "lon": 34.628889,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
