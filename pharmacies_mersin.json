@@ -184,7 +184,7 @@
     {
       "name": "ÇAKIR ECZANESİ",
       "district": "TARSUS",
-      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karş��sı",
+      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
       "phone": "03246130062",
       "lat": 36.909195,
       "lon": 34.883232,
@@ -212,6 +212,16 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
+      "name": "DOĞA ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH 1.CAD.CIHAN SAFAK APT.NO:27-2/B            \n          GÜVENEVLER MAH.GÜVEN SİTESİ KARŞISI FORUM DOĞU TRF 1.CD. 4 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
+      "phone": "03243285493",
+      "lat": 36.78561,
+      "lon": 34.592384,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
       "name": "YENİŞEHİR ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
@@ -228,16 +238,6 @@
       "phone": "03242904635",
       "lat": 36.785886,
       "lon": 34.539925,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "DOĞA ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH 1.CAD.CIHAN SAFAK APT.NO:27-2/B            \n          GÜVENEVLER MAH.GÜVEN SİTESİ KARŞISI FORUM DOĞU TRF 1.CD. 4 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
-      "phone": "03243285493",
-      "lat": 36.78561,
-      "lon": 34.592384,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     }
