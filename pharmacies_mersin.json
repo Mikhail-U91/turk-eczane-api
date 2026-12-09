@@ -152,26 +152,6 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "MAVİ ECZANESİ",
-      "district": "TARSUS",
-      "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
-      "phone": "03245040744",
-      "lat": 36.912445,
-      "lon": 34.867293,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
-      "name": "ÇAKIR ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
-      "phone": "03246130062",
-      "lat": 36.909195,
-      "lon": 34.883232,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "GÜLŞAH ECZANESİ",
       "district": "TARSUS",
       "address": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31           \n          Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
@@ -192,12 +172,22 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "SEVİ ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
-      "phone": "03243223346",
-      "lat": 36.813893,
-      "lon": 34.628889,
+      "name": "MAVİ ECZANESİ",
+      "district": "TARSUS",
+      "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
+      "phone": "03245040744",
+      "lat": 36.912445,
+      "lon": 34.867293,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
+      "name": "ÇAKIR ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖGRETMENLER MH. DUMLUPINAR BULV. NO:2/1D           \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246130062",
+      "lat": 36.909195,
+      "lon": 34.883232,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -208,6 +198,16 @@
       "phone": "03242230888",
       "lat": 36.84891,
       "lon": 34.610534,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "SEVİ ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
+      "phone": "03243223346",
+      "lat": 36.813893,
+      "lon": 34.628889,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
