@@ -2,6 +2,16 @@
   "snapshot": "09.12.2026",
   "sonuc": [
     {
+      "name": "JİYAN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
+      "phone": "03242342078",
+      "lat": 36.825434,
+      "lon": 34.64218,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
       "name": "MERİÇ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5314 SK. NO:14A           \n          TOROS DEVLET HASTANESİ (ESKİ SSK HASTANESİ) POLİKLİNİK GİRİŞİKARŞISI/AKDENİZ",
@@ -20,16 +30,6 @@
       "lon": 34.620492,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "JİYAN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
-      "phone": "03242342078",
-      "lat": 36.825434,
-      "lon": 34.64218,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "YÜCEL ECZANESİ",
@@ -92,6 +92,16 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
+      "name": "MERVE  ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "YENİ MH. 33163 SK. GÜL CD. MIZRAK 26 APT. NO:24           \n          YENİ MH. 33163 SK. CİTY HOSPİTAL (ESKİ DUYGU TIP MERKEZİ) ARKA ÇAPRAZI MEZİTLİ",
+      "phone": "03249994565",
+      "lat": 36.752208,
+      "lon": 34.536177,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
       "name": "ESİN ECZANESİ",
       "district": "MEZİTLİ",
       "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
@@ -112,16 +122,6 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "MERVE  ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "YENİ MH. 33163 SK. GÜL CD. MIZRAK 26 APT. NO:24           \n          YENİ MH. 33163 SK. CİTY HOSPİTAL (ESKİ DUYGU TIP MERKEZİ) ARKA ÇAPRAZI MEZİTLİ",
-      "phone": "03249994565",
-      "lat": 36.752208,
-      "lon": 34.536177,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "TUĞBA ECZANESİ",
       "district": "MUT",
       "address": "KÜLTÜR MAH.ELBEYLİ CAD.NO:11/A           \n          KÜLTÜR MH. ELBEYLİ CD. NO:11/A",
@@ -130,6 +130,16 @@
       "lon": 33.439814,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "GAZNELİ ECZANESİ",
@@ -142,12 +152,12 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
+      "name": "MAVİ ECZANESİ",
+      "district": "TARSUS",
+      "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
+      "phone": "03245040744",
+      "lat": 36.912445,
+      "lon": 34.867293,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 00:00"
     },
@@ -182,14 +192,14 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "MAVİ ECZANESİ",
-      "district": "TARSUS",
-      "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
-      "phone": "03245040744",
-      "lat": 36.912445,
-      "lon": 34.867293,
+      "name": "SEVİ ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
+      "phone": "03243223346",
+      "lat": 36.813893,
+      "lon": 34.628889,
       "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
+      "shiftend": "10.12.2026 08:00"
     },
     {
       "name": "POLAT ECZANESİ",
@@ -202,14 +212,14 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "SEVİ ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
-      "phone": "03243223346",
-      "lat": 36.813893,
-      "lon": 34.628889,
+      "name": "YENİŞEHİR ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
+      "phone": "03243265004",
+      "lat": 36.783504,
+      "lon": 34.604005,
       "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
+      "shiftend": "10.12.2026 00:00"
     },
     {
       "name": "KÜBRA ECZANESİ",
@@ -230,16 +240,6 @@
       "lon": 34.592384,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "YENİŞEHİR ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GAZİ MH. 1304 SK. NO:12B           \n          MUĞDAT CAMİİ CİVARI BİM ARKASI",
-      "phone": "03243265004",
-      "lat": 36.783504,
-      "lon": 34.604005,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
     }
   ]
 }
