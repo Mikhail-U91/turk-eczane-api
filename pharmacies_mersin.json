@@ -152,26 +152,6 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "GÜLŞAH ECZANESİ",
-      "district": "TARSUS",
-      "address": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31           \n          Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
-      "phone": "03246271355",
-      "lat": 36.940593,
-      "lon": 34.87238,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
-      "name": "EMEL ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58CE           \n          TARSUS DEVLET HASTANESİ KARŞISI",
-      "phone": "03246146263",
-      "lat": 36.914258,
-      "lon": 34.912932,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "MAVİ ECZANESİ",
       "district": "TARSUS",
       "address": "GAZİPAŞA MH. 1913 SK. NO:5B",
@@ -192,12 +172,22 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "POLAT ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
-      "phone": "03242230888",
-      "lat": 36.84891,
-      "lon": 34.610534,
+      "name": "GÜLŞAH ECZANESİ",
+      "district": "TARSUS",
+      "address": "KIRKLARSIRTI MAH.CELAL BAYAR CAD.NO:31           \n          Kırıklarsırtı Mh. Kırklarsırtı A.S.M civarı",
+      "phone": "03246271355",
+      "lat": 36.940593,
+      "lon": 34.87238,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
+      "name": "EMEL ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58CE           \n          TARSUS DEVLET HASTANESİ KARŞISI",
+      "phone": "03246146263",
+      "lat": 36.914258,
+      "lon": 34.912932,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -212,12 +202,12 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "DOĞA ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH 1.CAD.CIHAN SAFAK APT.NO:27-2/B            \n          GÜVENEVLER MAH.GÜVEN SİTESİ KARŞISI FORUM DOĞU TRF 1.CD. 4 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
-      "phone": "03243285493",
-      "lat": 36.78561,
-      "lon": 34.592384,
+      "name": "POLAT ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
+      "phone": "03242230888",
+      "lat": 36.84891,
+      "lon": 34.610534,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -238,6 +228,16 @@
       "phone": "03242904635",
       "lat": 36.785886,
       "lon": 34.539925,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "DOĞA ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH 1.CAD.CIHAN SAFAK APT.NO:27-2/B            \n          GÜVENEVLER MAH.GÜVEN SİTESİ KARŞISI FORUM DOĞU TRF 1.CD. 4 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
+      "phone": "03243285493",
+      "lat": 36.78561,
+      "lon": 34.592384,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     }
