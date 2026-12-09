@@ -2,16 +2,6 @@
   "snapshot": "09.12.2026",
   "sonuc": [
     {
-      "name": "ZÜMRÜT ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "IHSANiYE MAH.KUVAiMiLLiYE CAD.NO:185/A            \n          ESKİ DEVLET HASTANESİ KARŞISI NO:185/A/AKDENİZ",
-      "phone": "03243371975",
-      "lat": 36.80985,
-      "lon": 34.620492,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "JİYAN ECZANESİ",
       "district": "AKDENİZ",
       "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
@@ -28,6 +18,16 @@
       "phone": "03242371874",
       "lat": 36.807409,
       "lon": 34.635095,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "ZÜMRÜT ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "IHSANiYE MAH.KUVAiMiLLiYE CAD.NO:185/A            \n          ESKİ DEVLET HASTANESİ KARŞISI NO:185/A/AKDENİZ",
+      "phone": "03243371975",
+      "lat": 36.80985,
+      "lon": 34.620492,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -92,6 +92,16 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
+      "name": "ESİN ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
+      "phone": "03243588451",
+      "lat": 36.760026,
+      "lon": 34.511904,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 00:00"
+    },
+    {
       "name": "ARZU ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. 52136 SK. NO:1/A           \n          GMK BULV. SOLİ IŞIKLARI VARMADAN ENGLİSH HOME MAĞAZASI YANI",
@@ -112,32 +122,12 @@
       "shiftend": "10.12.2026 08:00"
     },
     {
-      "name": "ESİN ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
-      "phone": "03243588451",
-      "lat": 36.760026,
-      "lon": 34.511904,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 00:00"
-    },
-    {
       "name": "TUĞBA ECZANESİ",
       "district": "MUT",
       "address": "KÜLTÜR MAH.ELBEYLİ CAD.NO:11/A           \n          KÜLTÜR MH. ELBEYLİ CD. NO:11/A",
       "phone": "03247747191",
       "lat": 36.635849,
       "lon": 33.439814,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
-      "name": "GAZNELİ ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Göksu Mah. Atatürk Bulv. Çamlık Apt.  No:35/B           \n          GÖKSU MH. ATATÜRK BULV. ÇAMLIK APT.  NO:35/B",
-      "phone": "03247146664",
-      "lat": 36.380356,
-      "lon": 33.930805,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
@@ -150,6 +140,16 @@
       "lon": 33.877737,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 00:00"
+    },
+    {
+      "name": "GAZNELİ ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Göksu Mah. Atatürk Bulv. Çamlık Apt.  No:35/B           \n          GÖKSU MH. ATATÜRK BULV. ÇAMLIK APT.  NO:35/B",
+      "phone": "03247146664",
+      "lat": 36.380356,
+      "lon": 33.930805,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
     },
     {
       "name": "ÇAKIR ECZANESİ",
@@ -192,22 +192,22 @@
       "shiftend": "10.12.2026 00:00"
     },
     {
-      "name": "POLAT ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
-      "phone": "03242230888",
-      "lat": 36.84891,
-      "lon": 34.610534,
-      "workdate": "09.12.2026 18:00",
-      "shiftend": "10.12.2026 08:00"
-    },
-    {
       "name": "SEVİ ECZANESİ",
       "district": "TOROSLAR",
       "address": "Sağlık Mh. 86046 Sk. A Blok Bina No: 10/9            \n          ESKİ ÇEVİK KUVVET CİVARI TOROSLAR SAĞLIK ASM YANI (SAĞLIK MH. 86046 SK.)",
       "phone": "03243223346",
       "lat": 36.813893,
       "lon": 34.628889,
+      "workdate": "09.12.2026 18:00",
+      "shiftend": "10.12.2026 08:00"
+    },
+    {
+      "name": "POLAT ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "ÇAĞDAŞKENT MH. 93130 SK. NO: 1/A           \n          MERSİN ŞEHİR HASTANESİ CİVARI - TOKİ EVLERİ KARŞISI -ÇAĞDAŞKENT MH. 93130 SK.",
+      "phone": "03242230888",
+      "lat": 36.84891,
+      "lon": 34.610534,
       "workdate": "09.12.2026 18:00",
       "shiftend": "10.12.2026 08:00"
     },
