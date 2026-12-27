@@ -132,26 +132,6 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "TEMUR ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MH. 66 SOKAK NO:5/A           \n          GÖKSU MH. 66 Sok. No:5/A",
-      "phone": "03247145707",
-      "lat": 36.381567,
-      "lon": 33.931237,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
       "name": "GÜVEN ECZANESİ",
       "district": "SİLİFKE",
       "address": "Atakent Mah.Sazbaşı Bulvarı NO:383A/18           \n          ATAKENT SAĞLIK OCAĞI CİVARI KOÇAKLAR APT. MERSİN/SİLİFKE OTOYOLU ÜZERİ",
@@ -170,6 +150,26 @@
       "lon": 33.918316,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "TEMUR ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MH. 66 SOKAK NO:5/A           \n          GÖKSU MH. 66 Sok. No:5/A",
+      "phone": "03247145707",
+      "lat": 36.381567,
+      "lon": 33.931237,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "BELEN ECZANESİ",
@@ -212,16 +212,6 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "NEVGÜL ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "AKBELEN MH. TOROSLAR CD. NO:6/D           \n          KORAY AYDIN STADI ALTI SAGLIK OCAGI KARSISI",
-      "phone": "03243222255",
-      "lat": 36.82503,
-      "lon": 34.60045,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "ACİL ECZANESİ",
       "district": "TOROSLAR",
       "address": "KORUKENT MH. 96004 SK. NO:17/A-B           \n           ŞEHİR HASTANESİ YANI KORUKENT MAH. 96004 SOK. TOKİ KONUTLARI KARŞISI  TOROSLAR",
@@ -232,12 +222,12 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "DOST ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "EĞRİÇAM MAH. GAZİ MUSTAFA KEMAL BULV. NO:568/B           \n          1.Çevreyolu Üzeri, Sultaşa Otel Karşı Çaprazı, Devlet Su İşleri Yanı",
-      "phone": "03249994030",
-      "lat": 36.770995,
-      "lon": 34.562242,
+      "name": "NEVGÜL ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "AKBELEN MH. TOROSLAR CD. NO:6/D           \n          KORAY AYDIN STADI ALTI SAGLIK OCAGI KARSISI",
+      "phone": "03243222255",
+      "lat": 36.82503,
+      "lon": 34.60045,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
@@ -258,6 +248,16 @@
       "phone": "05318264850",
       "lat": 36.790093,
       "lon": 34.587467,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "DOST ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "EĞRİÇAM MAH. GAZİ MUSTAFA KEMAL BULV. NO:568/B           \n          1.Çevreyolu Üzeri, Sultaşa Otel Karşı Çaprazı, Devlet Su İşleri Yanı",
+      "phone": "03249994030",
+      "lat": 36.770995,
+      "lon": 34.562242,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     }
