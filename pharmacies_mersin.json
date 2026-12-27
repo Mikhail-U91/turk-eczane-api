@@ -92,16 +92,6 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "MEZİTLİ ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
-      "phone": "03243583685",
-      "lat": 36.74935,
-      "lon": 34.5289,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
       "name": "AHMET ALMAS ECZANESİ",
       "district": "MEZİTLİ",
       "address": "Akdeniz Mh. Yaşardoğu Cd. No:64/A            \n          Akdeniz Mh. Yaşardoğu Cd. 75. YIL ASM YANI",
@@ -122,6 +112,16 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
+      "name": "MEZİTLİ ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
+      "phone": "03243583685",
+      "lat": 36.74935,
+      "lon": 34.5289,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
+    },
+    {
       "name": "MUTLU ECZANESİ",
       "district": "MUT",
       "address": "PINARBAŞI MH. ATATÜRK BULV. NO:39/B           \n          ZİRAAT BANKASI CİVARI MUT/MERSİN",
@@ -130,26 +130,6 @@
       "lon": 33.438777,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "TEMUR ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MH. 66 SOKAK NO:5/A           \n          GÖKSU MH. 66 Sok. No:5/A",
-      "phone": "03247145707",
-      "lat": 36.381567,
-      "lon": 33.931237,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "ATLAS ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
-      "phone": "03247412368",
-      "lat": 36.317974,
-      "lon": 33.877737,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "GÜVEN ECZANESİ",
@@ -172,14 +152,24 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "GANNEMOĞLU ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖGRETMENLER MAH. DUMLUPINAR BULV. NO: 2/1F             \n          Özel MMT Amerikan Hastanesi Karşısı",
-      "phone": "03246140036",
-      "lat": 36.909222,
-      "lon": 34.883157,
+      "name": "TEMUR ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MH. 66 SOKAK NO:5/A           \n          GÖKSU MH. 66 Sok. No:5/A",
+      "phone": "03247145707",
+      "lat": 36.381567,
+      "lon": 33.931237,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "ATLAS ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MH. ATATÜRK BULV. NO:55B           \n          Taşucu Mah. Atatürk Blv. no:55B SİLİFKE",
+      "phone": "03247412368",
+      "lat": 36.317974,
+      "lon": 33.877737,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "PANZADE ECZANESİ",
@@ -210,6 +200,16 @@
       "lon": 34.853183,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "GANNEMOĞLU ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖGRETMENLER MAH. DUMLUPINAR BULV. NO: 2/1F             \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246140036",
+      "lat": 36.909222,
+      "lon": 34.883157,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "ACİL ECZANESİ",
