@@ -2,16 +2,6 @@
   "snapshot": "27.12.2026",
   "sonuc": [
     {
-      "name": "DEREN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
-      "phone": "03243365152",
-      "lat": 36.805363,
-      "lon": 34.633478,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "KARATAŞ ECZANESİ",
       "district": "AKDENİZ",
       "address": "İHSANİYE MH. KUVAİ MİLLİYE CD. NO.159/A           \n          ESKİ DEVLET HASTANESİ KARŞISI/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.64218,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "DEREN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
+      "phone": "03243365152",
+      "lat": 36.805363,
+      "lon": 34.633478,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "DEMİRCİOĞLU ECZANESİ",
@@ -92,16 +92,6 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "AHMET ALMAS ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Akdeniz Mh. Yaşardoğu Cd. No:64/A            \n          Akdeniz Mh. Yaşardoğu Cd. 75. YIL ASM YANI",
-      "phone": "05061512877",
-      "lat": 36.728608,
-      "lon": 34.499767,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "YUSUF ECZANESİ",
       "district": "MEZİTLİ",
       "address": "YENİ MH. 33174 SK. GAMZE-10 APT. NO:14/A           \n          MEZİTLİ YENİMAHALLE ASM KARŞISI",
@@ -120,6 +110,16 @@
       "lon": 34.5289,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "AHMET ALMAS ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Akdeniz Mh. Yaşardoğu Cd. No:64/A            \n          Akdeniz Mh. Yaşardoğu Cd. 75. YIL ASM YANI",
+      "phone": "05061512877",
+      "lat": 36.728608,
+      "lon": 34.499767,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "MUTLU ECZANESİ",
