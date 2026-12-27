@@ -2,16 +2,6 @@
   "snapshot": "27.12.2026",
   "sonuc": [
     {
-      "name": "JİYAN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
-      "phone": "03242342078",
-      "lat": 36.825434,
-      "lon": 34.64218,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
       "name": "DEREN ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
@@ -30,6 +20,16 @@
       "lon": 34.621505,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "JİYAN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
+      "phone": "03242342078",
+      "lat": 36.825434,
+      "lon": 34.64218,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "DEMİRCİOĞLU ECZANESİ",
@@ -92,16 +92,6 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "MEZİTLİ ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
-      "phone": "03243583685",
-      "lat": 36.74935,
-      "lon": 34.5289,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
       "name": "AHMET ALMAS ECZANESİ",
       "district": "MEZİTLİ",
       "address": "Akdeniz Mh. Yaşardoğu Cd. No:64/A            \n          Akdeniz Mh. Yaşardoğu Cd. 75. YIL ASM YANI",
@@ -120,6 +110,16 @@
       "lon": 34.538108,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "MEZİTLİ ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
+      "phone": "03243583685",
+      "lat": 36.74935,
+      "lon": 34.5289,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "MUTLU ECZANESİ",
@@ -172,26 +172,6 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "BELEN ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
-      "phone": "03245035039",
-      "lat": 36.923259,
-      "lon": 34.853183,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
-      "name": "GANNEMOĞLU ECZANESİ",
-      "district": "TARSUS",
-      "address": "ÖGRETMENLER MAH. DUMLUPINAR BULV. NO: 2/1F             \n          Özel MMT Amerikan Hastanesi Karşısı",
-      "phone": "03246140036",
-      "lat": 36.909222,
-      "lon": 34.883157,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "PANZADE ECZANESİ",
       "district": "TARSUS",
       "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
@@ -210,6 +190,26 @@
       "lon": 34.889691,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "BELEN ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
+      "phone": "03245035039",
+      "lat": 36.923259,
+      "lon": 34.853183,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "GANNEMOĞLU ECZANESİ",
+      "district": "TARSUS",
+      "address": "ÖGRETMENLER MAH. DUMLUPINAR BULV. NO: 2/1F             \n          Özel MMT Amerikan Hastanesi Karşısı",
+      "phone": "03246140036",
+      "lat": 36.909222,
+      "lon": 34.883157,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "ACİL ECZANESİ",
@@ -232,6 +232,16 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
+      "name": "DOST ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "EĞRİÇAM MAH. GAZİ MUSTAFA KEMAL BULV. NO:568/B           \n          1.Çevreyolu Üzeri, Sultaşa Otel Karşı Çaprazı, Devlet Su İşleri Yanı",
+      "phone": "03249994030",
+      "lat": 36.770995,
+      "lon": 34.562242,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
       "name": "GÜNGÖR ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "HÜRRIYET MAH.1742 SOK.NO:35/B           \n          HÜRRİYET MH. 1742 SK. CARREFOUR YOLU ÜZERİ MİGROS MARKET ARKA SOKAĞI 11 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
@@ -248,16 +258,6 @@
       "phone": "05318264850",
       "lat": 36.790093,
       "lon": 34.587467,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "DOST ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "EĞRİÇAM MAH. GAZİ MUSTAFA KEMAL BULV. NO:568/B           \n          1.Çevreyolu Üzeri, Sultaşa Otel Karşı Çaprazı, Devlet Su İşleri Yanı",
-      "phone": "03249994030",
-      "lat": 36.770995,
-      "lon": 34.562242,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     }
