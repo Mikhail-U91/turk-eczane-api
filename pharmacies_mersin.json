@@ -2,6 +2,16 @@
   "snapshot": "27.12.2026",
   "sonuc": [
     {
+      "name": "KARATAŞ ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "İHSANİYE MH. KUVAİ MİLLİYE CD. NO.159/A           \n          ESKİ DEVLET HASTANESİ KARŞISI/AKDENİZ",
+      "phone": "03243361952",
+      "lat": 36.808179,
+      "lon": 34.621505,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
       "name": "JİYAN ECZANESİ",
       "district": "AKDENİZ",
       "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
@@ -18,16 +28,6 @@
       "phone": "03243365152",
       "lat": 36.805363,
       "lon": 34.633478,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "KARATAŞ ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "İHSANİYE MH. KUVAİ MİLLİYE CD. NO.159/A           \n          ESKİ DEVLET HASTANESİ KARŞISI/AKDENİZ",
-      "phone": "03243361952",
-      "lat": 36.808179,
-      "lon": 34.621505,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
@@ -92,6 +92,16 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
+      "name": "YUSUF ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "YENİ MH. 33174 SK. GAMZE-10 APT. NO:14/A           \n          MEZİTLİ YENİMAHALLE ASM KARŞISI",
+      "phone": "03243574737",
+      "lat": 36.758181,
+      "lon": 34.538108,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
       "name": "MEZİTLİ ECZANESİ",
       "district": "MEZİTLİ",
       "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
@@ -112,22 +122,32 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "YUSUF ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "YENİ MH. 33174 SK. GAMZE-10 APT. NO:14/A           \n          MEZİTLİ YENİMAHALLE ASM KARŞISI",
-      "phone": "03243574737",
-      "lat": 36.758181,
-      "lon": 34.538108,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "MUTLU ECZANESİ",
       "district": "MUT",
       "address": "PINARBAŞI MH. ATATÜRK BULV. NO:39/B           \n          ZİRAAT BANKASI CİVARI MUT/MERSİN",
       "phone": "03247745888",
       "lat": 36.644304,
       "lon": 33.438777,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "GÜVEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Atakent Mah.Sazbaşı Bulvarı NO:383A/18           \n          ATAKENT SAĞLIK OCAĞI CİVARI KOÇAKLAR APT. MERSİN/SİLİFKE OTOYOLU ÜZERİ",
+      "phone": "03247225197",
+      "lat": 36.405557,
+      "lon": 34.070173,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "27.12.2026 19:00"
+    },
+    {
+      "name": "UYSALLAR ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "BURUNUCU MH. HASTANE CAD. NO:4/C           \n          BURUNUCU MAH 437/1 TAŞUCU",
+      "phone": "03247140830",
+      "lat": 36.343264,
+      "lon": 33.918316,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
@@ -152,24 +172,24 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "GÜVEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Atakent Mah.Sazbaşı Bulvarı NO:383A/18           \n          ATAKENT SAĞLIK OCAĞI CİVARI KOÇAKLAR APT. MERSİN/SİLİFKE OTOYOLU ÜZERİ",
-      "phone": "03247225197",
-      "lat": 36.405557,
-      "lon": 34.070173,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "27.12.2026 19:00"
-    },
-    {
-      "name": "UYSALLAR ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CAD. NO:4/C           \n          BURUNUCU MAH 437/1 TAŞUCU",
-      "phone": "03247140830",
-      "lat": 36.343264,
-      "lon": 33.918316,
+      "name": "PANZADE ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+      "phone": "03246263894",
+      "lat": 36.914296,
+      "lon": 34.912728,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "KAMER ECZANESİ",
+      "district": "TARSUS",
+      "address": "HÜRRIYET MAH.2215 SOK.NO:17           \n          Hürriyet Mh.Yeşilyurt ASM Karşısı Aşiyan Düğün Salonu Civarı",
+      "phone": "03246130335",
+      "lat": 36.929346,
+      "lon": 34.889691,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "BELEN ECZANESİ",
@@ -192,24 +212,14 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "PANZADE ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
-      "phone": "03246263894",
-      "lat": 36.914296,
-      "lon": 34.912728,
+      "name": "ACİL ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KORUKENT MH. 96004 SK. NO:17/A-B           \n           ŞEHİR HASTANESİ YANI KORUKENT MAH. 96004 SOK. TOKİ KONUTLARI KARŞISI  TOROSLAR",
+      "phone": "03242242020",
+      "lat": 36.851435,
+      "lon": 34.608321,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "KAMER ECZANESİ",
-      "district": "TARSUS",
-      "address": "HÜRRIYET MAH.2215 SOK.NO:17           \n          Hürriyet Mh.Yeşilyurt ASM Karşısı Aşiyan Düğün Salonu Civarı",
-      "phone": "03246130335",
-      "lat": 36.929346,
-      "lon": 34.889691,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "NEVGÜL ECZANESİ",
@@ -218,16 +228,6 @@
       "phone": "03243222255",
       "lat": 36.82503,
       "lon": 34.60045,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "ACİL ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KORUKENT MH. 96004 SK. NO:17/A-B           \n           ŞEHİR HASTANESİ YANI KORUKENT MAH. 96004 SOK. TOKİ KONUTLARI KARŞISI  TOROSLAR",
-      "phone": "03242242020",
-      "lat": 36.851435,
-      "lon": 34.608321,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
