@@ -2,16 +2,6 @@
   "snapshot": "27.12.2026",
   "sonuc": [
     {
-      "name": "JİYAN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
-      "phone": "03242342078",
-      "lat": 36.825434,
-      "lon": 34.64218,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
-    },
-    {
       "name": "DEREN ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
@@ -30,6 +20,16 @@
       "lon": 34.621505,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "JİYAN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "ŞEVKET SÜMER MAH. 5975 SOK. NO:59/A           \n          ŞEVKET SÜMER MH. SİTELER KARAKOLU YANI/AKDENİZ",
+      "phone": "03242342078",
+      "lat": 36.825434,
+      "lon": 34.64218,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "DEMİRCİOĞLU ECZANESİ",
@@ -132,26 +132,6 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "GÜVEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Atakent Mah.Sazbaşı Bulvarı NO:383A/18           \n          ATAKENT SAĞLIK OCAĞI CİVARI KOÇAKLAR APT. MERSİN/SİLİFKE OTOYOLU ÜZERİ",
-      "phone": "03247225197",
-      "lat": 36.405557,
-      "lon": 34.070173,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "27.12.2026 19:00"
-    },
-    {
-      "name": "UYSALLAR ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "BURUNUCU MH. HASTANE CAD. NO:4/C           \n          BURUNUCU MAH 437/1 TAŞUCU",
-      "phone": "03247140830",
-      "lat": 36.343264,
-      "lon": 33.918316,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "TEMUR ECZANESİ",
       "district": "SİLİFKE",
       "address": "GÖKSU MH. 66 SOKAK NO:5/A           \n          GÖKSU MH. 66 Sok. No:5/A",
@@ -172,14 +152,24 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "BELEN ECZANESİ",
-      "district": "TARSUS",
-      "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
-      "phone": "03245035039",
-      "lat": 36.923259,
-      "lon": 34.853183,
+      "name": "GÜVEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Atakent Mah.Sazbaşı Bulvarı NO:383A/18           \n          ATAKENT SAĞLIK OCAĞI CİVARI KOÇAKLAR APT. MERSİN/SİLİFKE OTOYOLU ÜZERİ",
+      "phone": "03247225197",
+      "lat": 36.405557,
+      "lon": 34.070173,
       "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
+      "shiftend": "27.12.2026 19:00"
+    },
+    {
+      "name": "UYSALLAR ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "BURUNUCU MH. HASTANE CAD. NO:4/C           \n          BURUNUCU MAH 437/1 TAŞUCU",
+      "phone": "03247140830",
+      "lat": 36.343264,
+      "lon": 33.918316,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "GANNEMOĞLU ECZANESİ",
@@ -212,14 +202,14 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "NEVGÜL ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "AKBELEN MH. TOROSLAR CD. NO:6/D           \n          KORAY AYDIN STADI ALTI SAGLIK OCAGI KARSISI",
-      "phone": "03243222255",
-      "lat": 36.82503,
-      "lon": 34.60045,
+      "name": "BELEN ECZANESİ",
+      "district": "TARSUS",
+      "address": "ALTAYLILAR MH. TURAN CD. NO:49A           \n          ALTAYLILAR ASM YANI BAL SİTESİ CİVARI",
+      "phone": "03245035039",
+      "lat": 36.923259,
+      "lon": 34.853183,
       "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "ACİL ECZANESİ",
@@ -232,12 +222,12 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "NAİME ŞENER  ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH. 1953 SK NO:14A/B           \n          GÜVENEVLER MH. 1953 SK. ÖZEL FORUM YAŞAM HASTANESİ ACİL KARŞISI YENİŞEHİR",
-      "phone": "05318264850",
-      "lat": 36.790093,
-      "lon": 34.587467,
+      "name": "NEVGÜL ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "AKBELEN MH. TOROSLAR CD. NO:6/D           \n          KORAY AYDIN STADI ALTI SAGLIK OCAGI KARSISI",
+      "phone": "03243222255",
+      "lat": 36.82503,
+      "lon": 34.60045,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
@@ -260,6 +250,16 @@
       "lon": 34.601047,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "NAİME ŞENER  ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH. 1953 SK NO:14A/B           \n          GÜVENEVLER MH. 1953 SK. ÖZEL FORUM YAŞAM HASTANESİ ACİL KARŞISI YENİŞEHİR",
+      "phone": "05318264850",
+      "lat": 36.790093,
+      "lon": 34.587467,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     }
   ]
 }
