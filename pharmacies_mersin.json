@@ -212,6 +212,16 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
+      "name": "ACİL ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KORUKENT MH. 96004 SK. NO:17/A-B           \n           ŞEHİR HASTANESİ YANI KORUKENT MAH. 96004 SOK. TOKİ KONUTLARI KARŞISI  TOROSLAR",
+      "phone": "03242242020",
+      "lat": 36.851435,
+      "lon": 34.608321,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
       "name": "NEVGÜL ECZANESİ",
       "district": "TOROSLAR",
       "address": "AKBELEN MH. TOROSLAR CD. NO:6/D           \n          KORAY AYDIN STADI ALTI SAGLIK OCAGI KARSISI",
@@ -222,14 +232,14 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
-      "name": "ACİL ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KORUKENT MH. 96004 SK. NO:17/A-B           \n           ŞEHİR HASTANESİ YANI KORUKENT MAH. 96004 SOK. TOKİ KONUTLARI KARŞISI  TOROSLAR",
-      "phone": "03242242020",
-      "lat": 36.851435,
-      "lon": 34.608321,
+      "name": "GÜNGÖR ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "HÜRRIYET MAH.1742 SOK.NO:35/B           \n          HÜRRİYET MH. 1742 SK. CARREFOUR YOLU ÜZERİ MİGROS MARKET ARKA SOKAĞI 11 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
+      "phone": "03243276507",
+      "lat": 36.793697,
+      "lon": 34.601047,
       "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
+      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "NAİME ŞENER  ECZANESİ",
@@ -250,16 +260,6 @@
       "lon": 34.562242,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "GÜNGÖR ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "HÜRRIYET MAH.1742 SOK.NO:35/B           \n          HÜRRİYET MH. 1742 SK. CARREFOUR YOLU ÜZERİ MİGROS MARKET ARKA SOKAĞI 11 NOLU SAĞLIK OCAĞI KARŞISI/YENİŞEHİR",
-      "phone": "03243276507",
-      "lat": 36.793697,
-      "lon": 34.601047,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
     }
   ]
 }
