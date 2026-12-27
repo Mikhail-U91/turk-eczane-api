@@ -2,16 +2,6 @@
   "snapshot": "27.12.2026",
   "sonuc": [
     {
-      "name": "DEREN ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
-      "phone": "03243365152",
-      "lat": 36.805363,
-      "lon": 34.633478,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "KARATAŞ ECZANESİ",
       "district": "AKDENİZ",
       "address": "İHSANİYE MH. KUVAİ MİLLİYE CD. NO.159/A           \n          ESKİ DEVLET HASTANESİ KARŞISI/AKDENİZ",
@@ -30,6 +20,16 @@
       "lon": 34.64218,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 00:00"
+    },
+    {
+      "name": "DEREN ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. NO:7/C           \n          TOROS DEVLET HASTANESİ ACİL  KARŞISI",
+      "phone": "03243365152",
+      "lat": 36.805363,
+      "lon": 34.633478,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
     },
     {
       "name": "DEMİRCİOĞLU ECZANESİ",
@@ -92,6 +92,16 @@
       "shiftend": "28.12.2026 08:00"
     },
     {
+      "name": "MEZİTLİ ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
+      "phone": "03243583685",
+      "lat": 36.74935,
+      "lon": 34.5289,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 00:00"
+    },
+    {
       "name": "AHMET ALMAS ECZANESİ",
       "district": "MEZİTLİ",
       "address": "Akdeniz Mh. Yaşardoğu Cd. No:64/A            \n          Akdeniz Mh. Yaşardoğu Cd. 75. YIL ASM YANI",
@@ -110,16 +120,6 @@
       "lon": 34.538108,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
-    },
-    {
-      "name": "MEZİTLİ ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Merkez Mah.Karaoğlan Cad.No:5/A           \n          MEZİTLİ MERKEZ MH. 2.NOLU ASM KARŞISI MEZİTLİ BELEDİYESİ CİVARI",
-      "phone": "03243583685",
-      "lat": 36.74935,
-      "lon": 34.5289,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 00:00"
     },
     {
       "name": "MUTLU ECZANESİ",
@@ -172,16 +172,6 @@
       "shiftend": "28.12.2026 00:00"
     },
     {
-      "name": "PANZADE ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
-      "phone": "03246263894",
-      "lat": 36.914296,
-      "lon": 34.912728,
-      "workdate": "27.12.2026 08:00",
-      "shiftend": "28.12.2026 08:00"
-    },
-    {
       "name": "KAMER ECZANESİ",
       "district": "TARSUS",
       "address": "HÜRRIYET MAH.2215 SOK.NO:17           \n          Hürriyet Mh.Yeşilyurt ASM Karşısı Aşiyan Düğün Salonu Civarı",
@@ -208,6 +198,16 @@
       "phone": "03246140036",
       "lat": 36.909222,
       "lon": 34.883157,
+      "workdate": "27.12.2026 08:00",
+      "shiftend": "28.12.2026 08:00"
+    },
+    {
+      "name": "PANZADE ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:58 CB           \n          YENİ DEVLET HAST. POLİKLİNİKLER KARŞISI",
+      "phone": "03246263894",
+      "lat": 36.914296,
+      "lon": 34.912728,
       "workdate": "27.12.2026 08:00",
       "shiftend": "28.12.2026 08:00"
     },
