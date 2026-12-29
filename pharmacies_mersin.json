@@ -92,16 +92,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "KARANFİL ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Akdeniz Mah.Yaşar Doğu Cad. Dışkapı No:58B           \n          YAŞAR DOĞU CADDESİ,ŞEHİT SEDAT GEZER KAVŞAĞI ÜZERİ",
-      "phone": "03249997207",
-      "lat": 36.729026,
-      "lon": 34.500689,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
-    },
-    {
       "name": "ZEYTİN  ECZANESİ",
       "district": "MEZİTLİ",
       "address": "YENİ MH. 33174 SK.NO:11B           \n          TOYOTA VE İSTİKBAL MOBİLYA ARA SOKAĞI . YENİ MAHALLE ASM YANI .  MEZİTLİ HÜKÜMET KONAĞI GÜNEYİ",
@@ -122,22 +112,22 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
+      "name": "KARANFİL ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Akdeniz Mah.Yaşar Doğu Cad. Dışkapı No:58B           \n          YAŞAR DOĞU CADDESİ,ŞEHİT SEDAT GEZER KAVŞAĞI ÜZERİ",
+      "phone": "03249997207",
+      "lat": 36.729026,
+      "lon": 34.500689,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
+    },
+    {
       "name": "MERKEZ ECZANESİ",
       "district": "MUT",
       "address": "PINARBASI MAH KOCAHACI SOK.NO:27/D           \n          PINARBASI MAH KOCAHACI SOK.NO.29 MUT",
       "phone": "03247741253",
       "lat": 36.644772,
       "lon": 33.438232,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "BİLGEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
-      "phone": "03247141648",
-      "lat": 36.380547,
-      "lon": 33.932197,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -150,6 +140,16 @@
       "lon": 33.879849,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "BİLGEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
+      "phone": "03247141648",
+      "lat": 36.380547,
+      "lon": 33.932197,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "DEMİRCAN ECZANESİ",
@@ -192,22 +192,22 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "MESUT  ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
-      "phone": "03243218998",
-      "lat": 36.826123,
-      "lon": 34.625282,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "SEZER ECZANESİ",
       "district": "TOROSLAR",
       "address": "ÇAĞDAŞKENT MH. 232. CD. NO:42AA           \n          ERZİNCANLAR SİTESİ KARŞI KÖŞESİ",
       "phone": "03242236685",
       "lat": 36.836911,
       "lon": 34.610148,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "MESUT  ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
+      "phone": "03243218998",
+      "lat": 36.826123,
+      "lon": 34.625282,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
