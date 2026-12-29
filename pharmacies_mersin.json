@@ -2,6 +2,16 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
+      "name": "GÜRSOY ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
+      "phone": "03242373169",
+      "lat": 36.80726,
+      "lon": 34.635184,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "ÇIĞLI ECZANESİ",
       "district": "AKDENİZ",
       "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
@@ -18,16 +28,6 @@
       "phone": "03242393722",
       "lat": 36.801134,
       "lon": 34.62706,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "GÜRSOY ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
-      "phone": "03242373169",
-      "lat": 36.80726,
-      "lon": 34.635184,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "KOÇAK ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
-      "phone": "03245153353",
-      "lat": 36.604326,
-      "lon": 34.314169,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
-    },
-    {
       "name": "ANIL ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
@@ -80,6 +70,16 @@
       "lon": 34.302666,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "KOÇAK ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
+      "phone": "03245153353",
+      "lat": 36.604326,
+      "lon": 34.314169,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
     },
     {
       "name": "YENİ ŞİFA ECZANESİ",
@@ -212,6 +212,16 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
+      "name": "SiLAHTAROĞLU ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GÜVENEVLER MAH.1902 SOK. NO:27/B           \n          GÜVEN SİTESİ KARŞISI  4 NOLU SAĞLIK OCAĞI KARŞISI",
+      "phone": "03243254891",
+      "lat": 36.785656,
+      "lon": 34.592521,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "PAPATYA ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "BATIKENT MH. İSTEMİHAN TALAY CD. LİFE COURT SİT. A BLOK NO:169 A/F           \n          BATIKENT MH. 2,5 ÇEVREYOLU GROSERİ KARŞISI",
@@ -230,16 +240,6 @@
       "lon": 34.603897,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
-    },
-    {
-      "name": "SiLAHTAROĞLU ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GÜVENEVLER MAH.1902 SOK. NO:27/B           \n          GÜVEN SİTESİ KARŞISI  4 NOLU SAĞLIK OCAĞI KARŞISI",
-      "phone": "03243254891",
-      "lat": 36.785656,
-      "lon": 34.592521,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
     }
   ]
 }
