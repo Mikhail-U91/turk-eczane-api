@@ -92,16 +92,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "ZEYTİN  ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "YENİ MH. 33174 SK.NO:11B           \n          TOYOTA VE İSTİKBAL MOBİLYA ARA SOKAĞI . YENİ MAHALLE ASM YANI .  MEZİTLİ HÜKÜMET KONAĞI GÜNEYİ",
-      "phone": "05352667412",
-      "lat": 36.758269,
-      "lon": 34.537774,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "GÜNDOĞDU ECZANESİ",
       "district": "MEZİTLİ",
       "address": "MERKEZ MH. VATAN CD. SİYENA 21 ŞEHRİ YILDIZ SİTESİ           \n          ŞIRDANCI HAMİT SIRASI, DONDURMACIM KARŞISI",
@@ -122,12 +112,32 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
+      "name": "ZEYTİN  ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "YENİ MH. 33174 SK.NO:11B           \n          TOYOTA VE İSTİKBAL MOBİLYA ARA SOKAĞI . YENİ MAHALLE ASM YANI .  MEZİTLİ HÜKÜMET KONAĞI GÜNEYİ",
+      "phone": "05352667412",
+      "lat": 36.758269,
+      "lon": 34.537774,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "MERKEZ ECZANESİ",
       "district": "MUT",
       "address": "PINARBASI MAH KOCAHACI SOK.NO:27/D           \n          PINARBASI MAH KOCAHACI SOK.NO.29 MUT",
       "phone": "03247741253",
       "lat": 36.644772,
       "lon": 33.438232,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "BİLGEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
+      "phone": "03247141648",
+      "lat": 36.380547,
+      "lon": 33.932197,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -140,16 +150,6 @@
       "lon": 33.879849,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
-    },
-    {
-      "name": "BİLGEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
-      "phone": "03247141648",
-      "lat": 36.380547,
-      "lon": 33.932197,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "DEMİRCAN ECZANESİ",
