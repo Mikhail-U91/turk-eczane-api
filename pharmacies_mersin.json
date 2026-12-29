@@ -2,6 +2,16 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
+      "name": "DAMLA ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "CAMISERIF MAH.170.CAD. CEMALPASA CAD. NO.93/C           \n          CAMİŞERİF MH. FABRİKALAR CD. EVKUR ALIŞVERİŞ MERKEZİ YANI / AKDENİZ",
+      "phone": "03242393722",
+      "lat": 36.801134,
+      "lon": 34.62706,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "GÜRSOY ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
@@ -18,16 +28,6 @@
       "phone": "03242379310",
       "lat": 36.790877,
       "lon": 34.622007,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "DAMLA ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "CAMISERIF MAH.170.CAD. CEMALPASA CAD. NO.93/C           \n          CAMİŞERİF MH. FABRİKALAR CD. EVKUR ALIŞVERİŞ MERKEZİ YANI / AKDENİZ",
-      "phone": "03242393722",
-      "lat": 36.801134,
-      "lon": 34.62706,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -132,16 +132,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "BİLGEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
-      "phone": "03247141648",
-      "lat": 36.380547,
-      "lon": 33.932197,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "TAŞUCU ECZANESİ",
       "district": "SİLİFKE",
       "address": "TAŞUCU MAH. İSMET İNÖNÜ CAD. NO:16/1           \n          İSMET İNÖNÜ CAD. MUTLULAR İŞ HANI NO:16 TAŞUCU",
@@ -152,12 +142,12 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "UZUN ECZANESİ",
-      "district": "TARSUS",
-      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
-      "phone": "03246131581",
-      "lat": 36.915629,
-      "lon": 34.915117,
+      "name": "BİLGEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
+      "phone": "03247141648",
+      "lat": 36.380547,
+      "lon": 33.932197,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -192,12 +182,12 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "MESUT  ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
-      "phone": "03243218998",
-      "lat": 36.826123,
-      "lon": 34.625282,
+      "name": "UZUN ECZANESİ",
+      "district": "TARSUS",
+      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
+      "phone": "03246131581",
+      "lat": 36.915629,
+      "lon": 34.915117,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -210,6 +200,26 @@
       "lon": 34.610148,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "MESUT  ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
+      "phone": "03243218998",
+      "lat": 36.826123,
+      "lon": 34.625282,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "ÖYKÜ ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GAZI MAH.1304.SOK.NO:12/A            \n          MUĞDAT CAMİ CİVARI, GAZİ ASM KARŞISI - POZCU",
+      "phone": "03243290585",
+      "lat": 36.78345,
+      "lon": 34.603897,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
     },
     {
       "name": "SiLAHTAROĞLU ECZANESİ",
@@ -230,16 +240,6 @@
       "lon": 34.554761,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "ÖYKÜ ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GAZI MAH.1304.SOK.NO:12/A            \n          MUĞDAT CAMİ CİVARI, GAZİ ASM KARŞISI - POZCU",
-      "phone": "03243290585",
-      "lat": 36.78345,
-      "lon": 34.603897,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
     }
   ]
 }
