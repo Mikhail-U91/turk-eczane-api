@@ -192,16 +192,6 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "SEZER ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "ÇAĞDAŞKENT MH. 232. CD. NO:42AA           \n          ERZİNCANLAR SİTESİ KARŞI KÖŞESİ",
-      "phone": "03242236685",
-      "lat": 36.836911,
-      "lon": 34.610148,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "MESUT  ECZANESİ",
       "district": "TOROSLAR",
       "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
@@ -212,14 +202,14 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "ÖYKÜ ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "GAZI MAH.1304.SOK.NO:12/A            \n          MUĞDAT CAMİ CİVARI, GAZİ ASM KARŞISI - POZCU",
-      "phone": "03243290585",
-      "lat": 36.78345,
-      "lon": 34.603897,
+      "name": "SEZER ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "ÇAĞDAŞKENT MH. 232. CD. NO:42AA           \n          ERZİNCANLAR SİTESİ KARŞI KÖŞESİ",
+      "phone": "03242236685",
+      "lat": 36.836911,
+      "lon": 34.610148,
       "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
+      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "SiLAHTAROĞLU ECZANESİ",
@@ -240,6 +230,16 @@
       "lon": 34.554761,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "ÖYKÜ ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "GAZI MAH.1304.SOK.NO:12/A            \n          MUĞDAT CAMİ CİVARI, GAZİ ASM KARŞISI - POZCU",
+      "phone": "03243290585",
+      "lat": 36.78345,
+      "lon": 34.603897,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
     }
   ]
 }
