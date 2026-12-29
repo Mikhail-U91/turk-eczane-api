@@ -132,16 +132,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "TAŞUCU ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "TAŞUCU MAH. İSMET İNÖNÜ CAD. NO:16/1           \n          İSMET İNÖNÜ CAD. MUTLULAR İŞ HANI NO:16 TAŞUCU",
-      "phone": "03247414986",
-      "lat": 36.319314,
-      "lon": 33.879849,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
-    },
-    {
       "name": "BİLGEN ECZANESİ",
       "district": "SİLİFKE",
       "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
@@ -152,24 +142,14 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "DEMİRCAN ECZANESİ",
-      "district": "TARSUS",
-      "address": "YENİ MH. 40114 SK. NO:4           \n          Yeni Mah. ASM Karşısı (Muhtarlık civarı",
-      "phone": "03246255451",
-      "lat": 36.92685,
-      "lon": 34.872746,
+      "name": "TAŞUCU ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "TAŞUCU MAH. İSMET İNÖNÜ CAD. NO:16/1           \n          İSMET İNÖNÜ CAD. MUTLULAR İŞ HANI NO:16 TAŞUCU",
+      "phone": "03247414986",
+      "lat": 36.319314,
+      "lon": 33.879849,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
-    },
-    {
-      "name": "UZUN ECZANESİ",
-      "district": "TARSUS",
-      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
-      "phone": "03246131581",
-      "lat": 36.915629,
-      "lon": 34.915117,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "YENİ ESER ECZANESİ",
@@ -190,6 +170,26 @@
       "lon": 34.899719,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "DEMİRCAN ECZANESİ",
+      "district": "TARSUS",
+      "address": "YENİ MH. 40114 SK. NO:4           \n          Yeni Mah. ASM Karşısı (Muhtarlık civarı",
+      "phone": "03246255451",
+      "lat": 36.92685,
+      "lon": 34.872746,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "UZUN ECZANESİ",
+      "district": "TARSUS",
+      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
+      "phone": "03246131581",
+      "lat": 36.915629,
+      "lon": 34.915117,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "SEZER ECZANESİ",
