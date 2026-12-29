@@ -2,16 +2,6 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
-      "name": "GÜRSOY ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
-      "phone": "03242373169",
-      "lat": 36.80726,
-      "lon": 34.635184,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "ÇIĞLI ECZANESİ",
       "district": "AKDENİZ",
       "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
@@ -28,6 +18,16 @@
       "phone": "03242393722",
       "lat": 36.801134,
       "lon": 34.62706,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "GÜRSOY ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
+      "phone": "03242373169",
+      "lat": 36.80726,
+      "lon": 34.635184,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "ANIL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
-      "phone": "03245155223",
-      "lat": 36.610793,
-      "lon": 34.302666,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "KOÇAK ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
@@ -82,6 +72,16 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
+      "name": "ANIL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
+      "phone": "03245155223",
+      "lat": 36.610793,
+      "lon": 34.302666,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "YENİ ŞİFA ECZANESİ",
       "district": "GÜLNAR",
       "address": "SARAY MAH.AKKAVAK CAD. NO:12/ABC           \n          SARAY MAHALLESİ AKKAVAK CADDESİ NO:12/ABC",
@@ -90,16 +90,6 @@
       "lon": 33.40321,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "KARANFİL ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "Akdeniz Mah.Yaşar Doğu Cad. Dışkapı No:58B           \n          YAŞAR DOĞU CADDESİ,ŞEHİT SEDAT GEZER KAVŞAĞI ÜZERİ",
-      "phone": "03249997207",
-      "lat": 36.729026,
-      "lon": 34.500689,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
     },
     {
       "name": "ZEYTİN  ECZANESİ",
@@ -118,6 +108,16 @@
       "phone": "05559623333",
       "lat": 36.745579,
       "lon": 34.517904,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "KARANFİL ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "Akdeniz Mah.Yaşar Doğu Cad. Dışkapı No:58B           \n          YAŞAR DOĞU CADDESİ,ŞEHİT SEDAT GEZER KAVŞAĞI ÜZERİ",
+      "phone": "03249997207",
+      "lat": 36.729026,
+      "lon": 34.500689,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
     },
@@ -152,16 +152,6 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "DEMİRCAN ECZANESİ",
-      "district": "TARSUS",
-      "address": "YENİ MH. 40114 SK. NO:4           \n          Yeni Mah. ASM Karşısı (Muhtarlık civarı",
-      "phone": "03246255451",
-      "lat": 36.92685,
-      "lon": 34.872746,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
-    },
-    {
       "name": "UZUN ECZANESİ",
       "district": "TARSUS",
       "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
@@ -192,14 +182,14 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "MESUT  ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
-      "phone": "03243218998",
-      "lat": 36.826123,
-      "lon": 34.625282,
+      "name": "DEMİRCAN ECZANESİ",
+      "district": "TARSUS",
+      "address": "YENİ MH. 40114 SK. NO:4           \n          Yeni Mah. ASM Karşısı (Muhtarlık civarı",
+      "phone": "03246255451",
+      "lat": 36.92685,
+      "lon": 34.872746,
       "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
+      "shiftend": "30.12.2026 00:00"
     },
     {
       "name": "SEZER ECZANESİ",
@@ -208,6 +198,16 @@
       "phone": "03242236685",
       "lat": 36.836911,
       "lon": 34.610148,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "MESUT  ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "KURDALi MAH.100041 SOK.NO:6/B           \n          KURDALİ MH. 100041 SK. KURDALİ CAMİİ CİVARI SELAHATTİN YANPAR ASM KARŞISI/TOROSLAR",
+      "phone": "03243218998",
+      "lat": 36.826123,
+      "lon": 34.625282,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
