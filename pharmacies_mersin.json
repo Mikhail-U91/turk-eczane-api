@@ -2,16 +2,6 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
-      "name": "ÇIĞLI ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
-      "phone": "03242379310",
-      "lat": 36.790877,
-      "lon": 34.622007,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "DAMLA ECZANESİ",
       "district": "AKDENİZ",
       "address": "CAMISERIF MAH.170.CAD. CEMALPASA CAD. NO.93/C           \n          CAMİŞERİF MH. FABRİKALAR CD. EVKUR ALIŞVERİŞ MERKEZİ YANI / AKDENİZ",
@@ -28,6 +18,16 @@
       "phone": "03242373169",
       "lat": 36.80726,
       "lon": 34.635184,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "ÇIĞLI ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
+      "phone": "03242379310",
+      "lat": 36.790877,
+      "lon": 34.622007,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "KOÇAK ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
-      "phone": "03245153353",
-      "lat": 36.604326,
-      "lon": 34.314169,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 00:00"
-    },
-    {
       "name": "ANIL ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
@@ -80,6 +70,16 @@
       "lon": 34.302666,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "KOÇAK ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
+      "phone": "03245153353",
+      "lat": 36.604326,
+      "lon": 34.314169,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 00:00"
     },
     {
       "name": "YENİ ŞİFA ECZANESİ",
@@ -132,16 +132,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "BİLGEN ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
-      "phone": "03247141648",
-      "lat": 36.380547,
-      "lon": 33.932197,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "TAŞUCU ECZANESİ",
       "district": "SİLİFKE",
       "address": "TAŞUCU MAH. İSMET İNÖNÜ CAD. NO:16/1           \n          İSMET İNÖNÜ CAD. MUTLULAR İŞ HANI NO:16 TAŞUCU",
@@ -152,12 +142,12 @@
       "shiftend": "30.12.2026 00:00"
     },
     {
-      "name": "UZUN ECZANESİ",
-      "district": "TARSUS",
-      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
-      "phone": "03246131581",
-      "lat": 36.915629,
-      "lon": 34.915117,
+      "name": "BİLGEN ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "GÖKSU MAH. OĞUZ KAĞAN CAD. NO:18/D           \n          SİLİFKE ESKİ HASTANE KARŞ. TRAFİK ISIKLARI CİVARI",
+      "phone": "03247141648",
+      "lat": 36.380547,
+      "lon": 33.932197,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -190,6 +180,16 @@
       "lon": 34.872746,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "UZUN ECZANESİ",
+      "district": "TARSUS",
+      "address": "82 EVLER MAH. İBNİ SİNA BULV. No:10/A",
+      "phone": "03246131581",
+      "lat": 36.915629,
+      "lon": 34.915117,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "SEZER ECZANESİ",
