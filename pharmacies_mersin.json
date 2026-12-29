@@ -2,16 +2,6 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
-      "name": "GÜRSOY ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
-      "phone": "03242373169",
-      "lat": 36.80726,
-      "lon": 34.635184,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "ÇIĞLI ECZANESİ",
       "district": "AKDENİZ",
       "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
@@ -28,6 +18,16 @@
       "phone": "03242393722",
       "lat": 36.801134,
       "lon": 34.62706,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
+      "name": "GÜRSOY ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
+      "phone": "03242373169",
+      "lat": 36.80726,
+      "lon": 34.635184,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "30.12.2026 08:00"
     },
     {
-      "name": "ANIL ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
-      "phone": "03245155223",
-      "lat": 36.610793,
-      "lon": 34.302666,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
       "name": "KOÇAK ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH.ABDURAHMANSEVK CAD.NO:I29/A            \n          MERKEZ MAHALLESI ABDURAHMANSEVK CADDESI29/A  İLÇE MÜFTÜLÜĞÜ YANI",
@@ -80,6 +70,16 @@
       "lon": 34.314169,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 00:00"
+    },
+    {
+      "name": "ANIL ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD. NO:80/G           \n           MERKEZ MH. KAZIM KARABEKIR CD.MERSIN",
+      "phone": "03245155223",
+      "lat": 36.610793,
+      "lon": 34.302666,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
     },
     {
       "name": "YENİ ŞİFA ECZANESİ",
