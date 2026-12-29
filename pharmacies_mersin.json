@@ -2,6 +2,16 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
+      "name": "GÜRSOY ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
+      "phone": "03242373169",
+      "lat": 36.80726,
+      "lon": 34.635184,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "ÇIĞLI ECZANESİ",
       "district": "AKDENİZ",
       "address": "KÜLTÜR MAH.4303 SOK.ÇAMLIBEL APT.NO:23/D           \n          KÜLTÜR MH. 4303 SK. 23/D  SİSTEM TIP ACİL GİRİŞİ KARŞISI/AKDENİZ",
@@ -18,16 +28,6 @@
       "phone": "03242393722",
       "lat": 36.801134,
       "lon": 34.62706,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "GÜRSOY ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
-      "phone": "03242373169",
-      "lat": 36.80726,
-      "lon": 34.635184,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
