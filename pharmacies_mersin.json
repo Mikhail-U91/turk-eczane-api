@@ -2,6 +2,16 @@
   "snapshot": "29.12.2026",
   "sonuc": [
     {
+      "name": "DAMLA ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "CAMISERIF MAH.170.CAD. CEMALPASA CAD. NO.93/C           \n          CAMİŞERİF MH. FABRİKALAR CD. EVKUR ALIŞVERİŞ MERKEZİ YANI / AKDENİZ",
+      "phone": "03242393722",
+      "lat": 36.801134,
+      "lon": 34.62706,
+      "workdate": "29.12.2026 18:00",
+      "shiftend": "30.12.2026 08:00"
+    },
+    {
       "name": "GÜRSOY ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MAH. 5314 SK. NO:12A           \n          TOROS DEVLET HASTANESİ OTOPARK KARŞISI",
@@ -18,16 +28,6 @@
       "phone": "03242379310",
       "lat": 36.790877,
       "lon": 34.622007,
-      "workdate": "29.12.2026 18:00",
-      "shiftend": "30.12.2026 08:00"
-    },
-    {
-      "name": "DAMLA ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "CAMISERIF MAH.170.CAD. CEMALPASA CAD. NO.93/C           \n          CAMİŞERİF MH. FABRİKALAR CD. EVKUR ALIŞVERİŞ MERKEZİ YANI / AKDENİZ",
-      "phone": "03242393722",
-      "lat": 36.801134,
-      "lon": 34.62706,
       "workdate": "29.12.2026 18:00",
       "shiftend": "30.12.2026 08:00"
     },
