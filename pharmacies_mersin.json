@@ -162,16 +162,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "VEYSEL ECZANESİ",
-      "district": "TARSUS",
-      "address": "FAHRETTİNPAŞA MH. 1427 SK. NO:8/A           \n          FAHRETTTİNPAŞA MH. FAHRETTİNPAŞA ASM KARŞISI",
-      "phone": "03246136626",
-      "lat": 36.940359,
-      "lon": 34.897765,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 00:00"
-    },
-    {
       "name": "ZÜLAL ECZANESİ",
       "district": "TARSUS",
       "address": "ERGENEKON MH. 1240 SK. NO:9A           \n          ŞEHİT YURDAKUL  ALCAN OKULU KARŞISI",
@@ -202,14 +192,14 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "ÇAĞDAŞKENT ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "ÇAGDASKENT MAH. 229 CAD.NO:10/C           \n          ÇAĞDAŞKENT MH. 229. CD. ERZİNCANLILAR SİTESİ KARŞISI SÜLEYMAN GÖK ASM CİVARI/TOROSLAR",
-      "phone": "03242233636",
-      "lat": 36.835734,
-      "lon": 34.611018,
+      "name": "VEYSEL ECZANESİ",
+      "district": "TARSUS",
+      "address": "FAHRETTİNPAŞA MH. 1427 SK. NO:8/A           \n          FAHRETTTİNPAŞA MH. FAHRETTİNPAŞA ASM KARŞISI",
+      "phone": "03246136626",
+      "lat": 36.940359,
+      "lon": 34.897765,
       "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
+      "shiftend": "02.01.2027 00:00"
     },
     {
       "name": "KUTLUAY ECZANESİ",
@@ -218,6 +208,16 @@
       "phone": "03243212437",
       "lat": 36.819553,
       "lon": 34.614865,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "ÇAĞDAŞKENT ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "ÇAGDASKENT MAH. 229 CAD.NO:10/C           \n          ÇAĞDAŞKENT MH. 229. CD. ERZİNCANLILAR SİTESİ KARŞISI SÜLEYMAN GÖK ASM CİVARI/TOROSLAR",
+      "phone": "03242233636",
+      "lat": 36.835734,
+      "lon": 34.611018,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
