@@ -2,16 +2,6 @@
   "snapshot": "01.01.2027",
   "sonuc": [
     {
-      "name": "BOZDAĞ ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. NO:1A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI",
-      "phone": "03242316590",
-      "lat": 36.805038,
-      "lon": 34.633749,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "İREM ECZANESİ",
       "district": "AKDENİZ",
       "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
@@ -28,6 +18,16 @@
       "phone": "03243575857",
       "lat": 36.809107,
       "lon": 34.62257,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "BOZDAĞ ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. NO:1A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI",
+      "phone": "03242316590",
+      "lat": 36.805038,
+      "lon": 34.633749,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -132,6 +132,16 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
+      "name": "GÖKSU ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Göksu Mah. Oğuz Kağan Cad.No:15/B            \n          ESKİ SİLİFKE DEVLET HASTANESİ  YANI UFUK LOKANTASI KARŞISI",
+      "phone": "03247120502",
+      "lat": 36.381575,
+      "lon": 33.931827,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
       "name": "MİRA ECZANESİ",
       "district": "SİLİFKE",
       "address": "TAŞUCU MH. ATATÜRK_15 SK. NO:31/A           \n          TAŞUCU KAPALI PAZAR YERİ KARŞISI",
@@ -148,16 +158,6 @@
       "phone": "03247151063",
       "lat": 36.343589,
       "lon": 33.917954,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
-      "name": "GÖKSU ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Göksu Mah. Oğuz Kağan Cad.No:15/B            \n          ESKİ SİLİFKE DEVLET HASTANESİ  YANI UFUK LOKANTASI KARŞISI",
-      "phone": "03247120502",
-      "lat": 36.381575,
-      "lon": 33.931827,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
