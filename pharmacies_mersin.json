@@ -2,16 +2,6 @@
   "snapshot": "01.01.2027",
   "sonuc": [
     {
-      "name": "BOZDAĞ ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "YENİ MH. 5328 SK. NO:1A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI",
-      "phone": "03242316590",
-      "lat": 36.805038,
-      "lon": 34.633749,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "İREM ECZANESİ",
       "district": "AKDENİZ",
       "address": "GÜNEŞ MH. 5822 SK. NO:5/A           \n          SELAHATTİN EYYUBİ SAĞLIK OCAĞI YANI",
@@ -28,6 +18,16 @@
       "phone": "03243575857",
       "lat": 36.809107,
       "lon": 34.62257,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "BOZDAĞ ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "YENİ MH. 5328 SK. NO:1A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI",
+      "phone": "03242316590",
+      "lat": 36.805038,
+      "lon": 34.633749,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -62,16 +62,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "GÖKÜŞ ECZANESİ",
-      "district": "ERDEMLİ",
-      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD.NO:84/C            \n          ERDEMLİ DEVLET HASTANESİ KARŞISI",
-      "phone": "03245151242",
-      "lat": 36.611077,
-      "lon": 34.302406,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "SAMET ECZANESİ",
       "district": "ERDEMLİ",
       "address": "MERKEZ MAH.A.SEVK CAD.NO:25/B            \n          MÜFTÜLÜK YANI /ERDEMLİ",
@@ -82,12 +72,32 @@
       "shiftend": "02.01.2027 00:00"
     },
     {
+      "name": "GÖKÜŞ ECZANESİ",
+      "district": "ERDEMLİ",
+      "address": "MERKEZ MAH. KAZIM KARABEKİR CAD.NO:84/C            \n          ERDEMLİ DEVLET HASTANESİ KARŞISI",
+      "phone": "03245151242",
+      "lat": 36.611077,
+      "lon": 34.302406,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
       "name": "BÜŞRA ECZANESİ",
       "district": "GÜLNAR",
       "address": "HACIPINAR MH. ATATÜRK CD. NO:45           \n          ÇARŞI İÇİ , MERKEZ CAMİ KARŞISI",
       "phone": "05335469098",
       "lat": 36.338377,
       "lon": 33.40094,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "BARAN ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "AKDENİZ MH. YAŞARDOĞU CD. PLATİN PLAZA NO:14A           \n          MEZİTLİ KADIN ÜRETİCİ PAZARI ÇAPRAZI",
+      "phone": "05335184947",
+      "lat": 36.735498,
+      "lon": 34.511942,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -112,22 +122,22 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "BARAN ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "AKDENİZ MH. YAŞARDOĞU CD. PLATİN PLAZA NO:14A           \n          MEZİTLİ KADIN ÜRETİCİ PAZARI ÇAPRAZI",
-      "phone": "05335184947",
-      "lat": 36.735498,
-      "lon": 34.511942,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "MUTLU ECZANESİ",
       "district": "MUT",
       "address": "PINARBAŞI MH. ATATÜRK BULV. NO:39/B           \n          ZİRAAT BANKASI CİVARI MUT/MERSİN",
       "phone": "03247745888",
       "lat": 36.644304,
       "lon": 33.438777,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "GÖKSU ECZANESİ",
+      "district": "SİLİFKE",
+      "address": "Göksu Mah. Oğuz Kağan Cad.No:15/B            \n          ESKİ SİLİFKE DEVLET HASTANESİ  YANI UFUK LOKANTASI KARŞISI",
+      "phone": "03247120502",
+      "lat": 36.381575,
+      "lon": 33.931827,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -148,16 +158,6 @@
       "phone": "03247151063",
       "lat": 36.343589,
       "lon": 33.917954,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
-      "name": "GÖKSU ECZANESİ",
-      "district": "SİLİFKE",
-      "address": "Göksu Mah. Oğuz Kağan Cad.No:15/B            \n          ESKİ SİLİFKE DEVLET HASTANESİ  YANI UFUK LOKANTASI KARŞISI",
-      "phone": "03247120502",
-      "lat": 36.381575,
-      "lon": 33.931827,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -222,16 +222,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "OKTAY YILMAZ ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "BARBAROS MH. 2106 SK. NO:8/A           \n           YENİŞEHİR 1 NOLU ASM (ANADOLU ASM)  KARŞISI  YENİŞEHİR",
-      "phone": "03243370120",
-      "lat": 36.784839,
-      "lon": 34.579881,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "VİTAMİN ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "Gmk Bulv. Eğriçam Mah. Kılıç Apt Altı No:570/A           \n          GMK BULV. EĞRİÇAM MH. ADNAN ÖZÇELİK ASM YANI - SULTAŞA OTEL KARŞISI - DSİ BİTİŞİĞİ /YENİŞEHİR",
@@ -248,6 +238,16 @@
       "phone": "03243290055",
       "lat": 36.7897,
       "lon": 34.602681,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "OKTAY YILMAZ ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "BARBAROS MH. 2106 SK. NO:8/A           \n           YENİŞEHİR 1 NOLU ASM (ANADOLU ASM)  KARŞISI  YENİŞEHİR",
+      "phone": "03243370120",
+      "lat": 36.784839,
+      "lon": 34.579881,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     }
