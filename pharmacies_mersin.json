@@ -162,16 +162,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "GÜLER ECZANESİ",
-      "district": "TARSUS",
-      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:56B           \n          YENİ DEVLET HASTANESİ POLİKLİNİKLER KAPISI KARŞISI",
-      "phone": "03245023858",
-      "lat": 36.914521,
-      "lon": 34.912042,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "VEYSEL ECZANESİ",
       "district": "TARSUS",
       "address": "FAHRETTİNPAŞA MH. 1427 SK. NO:8/A           \n          FAHRETTTİNPAŞA MH. FAHRETTİNPAŞA ASM KARŞISI",
@@ -202,12 +192,12 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "KUTLUAY ECZANESİ",
-      "district": "TOROSLAR",
-      "address": "TOZKOPARAN MH. 87045 SK. NO:21/A-B           \n          ÇUKUROVA İLKOKULU VE  TOZKOPARAN ASM KARŞISI",
-      "phone": "03243212437",
-      "lat": 36.819553,
-      "lon": 34.614865,
+      "name": "GÜLER ECZANESİ",
+      "district": "TARSUS",
+      "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:56B           \n          YENİ DEVLET HASTANESİ POLİKLİNİKLER KAPISI KARŞISI",
+      "phone": "03245023858",
+      "lat": 36.914521,
+      "lon": 34.912042,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
@@ -218,6 +208,16 @@
       "phone": "03242233636",
       "lat": 36.835734,
       "lon": 34.611018,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "KUTLUAY ECZANESİ",
+      "district": "TOROSLAR",
+      "address": "TOZKOPARAN MH. 87045 SK. NO:21/A-B           \n          ÇUKUROVA İLKOKULU VE  TOZKOPARAN ASM KARŞISI",
+      "phone": "03243212437",
+      "lat": 36.819553,
+      "lon": 34.614865,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     },
