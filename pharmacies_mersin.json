@@ -222,16 +222,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "VİTAMİN ECZANESİ",
-      "district": "YENİŞEHİR",
-      "address": "Gmk Bulv. Eğriçam Mah. Kılıç Apt Altı No:570/A           \n          GMK BULV. EĞRİÇAM MH. ADNAN ÖZÇELİK ASM YANI - SULTAŞA OTEL KARŞISI - DSİ BİTİŞİĞİ /YENİŞEHİR",
-      "phone": "03245021112",
-      "lat": 36.770883,
-      "lon": 34.561985,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "BATUHAN ECZANESİ",
       "district": "YENİŞEHİR",
       "address": "CUMHURİYET MH. İSMET İNÖNÜ BULV. NO:93B           \n          POZCU ÇİLEK MOBİLYA KARŞI ÇAPRAZI",
@@ -248,6 +238,16 @@
       "phone": "03243370120",
       "lat": 36.784839,
       "lon": 34.579881,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
+    },
+    {
+      "name": "VİTAMİN ECZANESİ",
+      "district": "YENİŞEHİR",
+      "address": "Gmk Bulv. Eğriçam Mah. Kılıç Apt Altı No:570/A           \n          GMK BULV. EĞRİÇAM MH. ADNAN ÖZÇELİK ASM YANI - SULTAŞA OTEL KARŞISI - DSİ BİTİŞİĞİ /YENİŞEHİR",
+      "phone": "03245021112",
+      "lat": 36.770883,
+      "lon": 34.561985,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
     }
