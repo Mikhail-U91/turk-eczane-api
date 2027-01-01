@@ -2,16 +2,6 @@
   "snapshot": "01.01.2027",
   "sonuc": [
     {
-      "name": "PINAR ECZANESİ",
-      "district": "AKDENİZ",
-      "address": "NUSRATİYE MH. 5026 SK. NO:36C           \n          ESKİ DEVLET HASTANESİ ARKA SOKAĞI, SHELL PETROL SOKAĞI",
-      "phone": "03243575857",
-      "lat": 36.809107,
-      "lon": 34.62257,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "BOZDAĞ ECZANESİ",
       "district": "AKDENİZ",
       "address": "YENİ MH. 5328 SK. NO:1A           \n          TOROS DEVLET HASTANESİ ACİL KAPISI KARŞISI",
@@ -30,6 +20,16 @@
       "lon": 34.637589,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 00:00"
+    },
+    {
+      "name": "PINAR ECZANESİ",
+      "district": "AKDENİZ",
+      "address": "NUSRATİYE MH. 5026 SK. NO:36C           \n          ESKİ DEVLET HASTANESİ ARKA SOKAĞI, SHELL PETROL SOKAĞI",
+      "phone": "03243575857",
+      "lat": 36.809107,
+      "lon": 34.62257,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
     },
     {
       "name": "SİNANOĞLU ECZANESİ",
@@ -162,16 +162,6 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
-      "name": "LÜTFİYE ECZANESİ",
-      "district": "TARSUS",
-      "address": "GÖZLÜKULE MH. KAZIM KARABEKİR CD. NO:18A           \n          ÖZEL ORTADOĞU CERRAHİ TIP MERKEZİ YANI",
-      "phone": "03246140014",
-      "lat": 36.911887,
-      "lon": 34.893622,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 08:00"
-    },
-    {
       "name": "GÜLER ECZANESİ",
       "district": "TARSUS",
       "address": "TEKKE MH. TÜRKMENİSTAN CD. NO:56B           \n          YENİ DEVLET HASTANESİ POLİKLİNİKLER KAPISI KARŞISI",
@@ -200,6 +190,16 @@
       "lon": 34.859794,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 00:00"
+    },
+    {
+      "name": "LÜTFİYE ECZANESİ",
+      "district": "TARSUS",
+      "address": "GÖZLÜKULE MH. KAZIM KARABEKİR CD. NO:18A           \n          ÖZEL ORTADOĞU CERRAHİ TIP MERKEZİ YANI",
+      "phone": "03246140014",
+      "lat": 36.911887,
+      "lon": 34.893622,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 08:00"
     },
     {
       "name": "KUTLUAY ECZANESİ",
