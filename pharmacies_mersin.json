@@ -92,6 +92,16 @@
       "shiftend": "02.01.2027 08:00"
     },
     {
+      "name": "ESİN ECZANESİ",
+      "district": "MEZİTLİ",
+      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
+      "phone": "03243588451",
+      "lat": 36.760026,
+      "lon": 34.511904,
+      "workdate": "01.01.2027 08:00",
+      "shiftend": "02.01.2027 00:00"
+    },
+    {
       "name": "DİLA BANGİZ ECZANESİ",
       "district": "MEZİTLİ",
       "address": "FATİH MH. 30028 SK. NO:7A           \n          MEDİKAL PARK KARŞISI DERYA OTOMOTİV ARKASI DERYA SANAT SOKAĞINDAN SAHİLE DOĞRU 500 METRE İLERİDE",
@@ -110,16 +120,6 @@
       "lon": 34.511942,
       "workdate": "01.01.2027 08:00",
       "shiftend": "02.01.2027 08:00"
-    },
-    {
-      "name": "ESİN ECZANESİ",
-      "district": "MEZİTLİ",
-      "address": "ÇANKAYA MAH. 37202 SK. NO:17/A             \n          FINDIKPINARI CADDESİ KUYULUK ASM KARŞISI KUYULUK/ MEZİTLİ/MERSİN",
-      "phone": "03243588451",
-      "lat": 36.760026,
-      "lon": 34.511904,
-      "workdate": "01.01.2027 08:00",
-      "shiftend": "02.01.2027 00:00"
     },
     {
       "name": "MUTLU ECZANESİ",
